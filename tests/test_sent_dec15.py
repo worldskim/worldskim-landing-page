@@ -38,7 +38,7 @@ class Dec15SourceIntegrity(unittest.TestCase):
   self.assertTrue(p.find('a',href=r['cover']['original_url']))
   self.assertEqual(p.select_one('link[rel="canonical"]')['href'],'https://worldskim.com/editions/2026-12-15.html')
   self.assertNotIn('*|UNSUB|*',str(p))
-  self.assertIn('Monday, December 15, 2026',p.select_one('.intro .eyebrow').text)
+  self.assertIn('Tuesday, December 15, 2026',p.select_one('.intro .eyebrow').text)
  def test_archive_order_and_adjacent_navigation(self):
   for name in ['index.html','archive.html']:
    text=(ROOT/name).read_text();cfg=read_config(text)
