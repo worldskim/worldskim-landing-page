@@ -1,0 +1,26 @@
+{
+  "id": "01a27b16-8f90-71f6-bc8f-7208703050dd",
+  "name": "December 15, 2026",
+  "subject": "G20 Opens at Trump's Doral, India Mine Blast Traps Dozens, and Two Planes Collide at JFK",
+  "status": "complete",
+  "started": 1797363981,
+  "sent": 1797363987,
+  "num_sent": 521,
+  "provider": "BigMailer",
+  "brand": "01982f03-930f-4375-bf39-d5563d97800b",
+  "source": "Fresh authenticated GET campaign detail, complete HTML",
+  "html_sha256": "590e1451d10f55a679dade85155f5d781b5afb1d8677e279105147f235cce39f",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/body-of-water-near-of-city-high-rise-buildings-KTdzeb28jyo",
+    "author": "Muzammil Soorma",
+    "license": "Free to use under the Unsplash License; original page verified 2026-12-16",
+    "context": "Miami skyline, Rickenbacker Causeway, published August 29 2018; contextual file photograph, not summit photography"
+  },
+  "notes": [
+    "Explicitly authorized missing Dec15 edition, Dec16 remains latest",
+    "Sent HTML says Monday December 15; retained verbatim in article, calendar Tuesday in archive/navigation",
+    "No sent poll or trivia answer key; no fabricated interaction",
+    "No ESP writes or sends"
+  ]
+}
