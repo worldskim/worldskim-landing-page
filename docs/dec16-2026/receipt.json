@@ -1,0 +1,25 @@
+{
+  "id": "01a27ef0-4a5f-775c-9348-40ce7ace47e6",
+  "name": "December 16, 2026",
+  "subject": "Russia and Ukraine Swap 1,000 Prisoners, the Dow Erases 2026 Gains, and the House Stalls the Defense Bill",
+  "status": "complete",
+  "started": 1797427090,
+  "sent": 1797427107,
+  "num_sent": 2424,
+  "html_sha256": "6a04c25e710c2514509d96b32b6a280e5ebf2e0d6171140719a43d177af6869e",
+  "provider": "BigMailer",
+  "brand": "01982f03-930f-4375-bf39-d5563d97800b",
+  "source": "Authenticated GET bulk-campaign detail, full HTML",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1645978276319-1ab054c243bc?fm=jpg&fit=crop&w=1280&h=720&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-yellow-flag-flying-on-top-of-a-tall-pole-32c_lBEJ0S4",
+    "author": "Leonhard Niederwimmer",
+    "license": "Free to use under the Unsplash License; original page read 2026-12-16",
+    "context": "Lviv flag, February 28 2022; file photo, not event photography"
+  },
+  "notes": [
+    "No historical backfill",
+    "No ESP mutations",
+    "Poll source URLs preserved; backend registration not established"
+  ]
+}
