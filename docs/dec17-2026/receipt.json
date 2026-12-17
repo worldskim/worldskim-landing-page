@@ -1,0 +1,31 @@
+{
+  "id": "01a28400-9608-70cb-a9d9-b4c88797bb1c",
+  "name": "World Skim | 2026-12-17",
+  "subject": "UN Peacekeepers Killed, Gulf Attacks, and Online Groceries on Hold",
+  "status": "complete",
+  "started": 1797517803,
+  "sent": 1797517820,
+  "num_sent": 2539,
+  "provider": "BigMailer",
+  "brand": "01982f03-930f-4375-bf39-d5563d97800b",
+  "connection_id": "RoK2GDcnrDvLaq2TjZo4Aw",
+  "html_sha256": "6c66ccd56dc554f212e88be0e3cbf76112571d075d2e08d9816eea73177693e0",
+  "content_digest": "sha256:87be234729a8d66669e9ed6fa478165ad1377892bfc3e2f71bab6fedcc249625",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1673296630925-a16a5592cc14?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/the-united-nations-emblem-is-on-display-in-front-of-a-window-WVXJSJmA0Zc",
+    "author": "Bernd Dittrich",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-17",
+    "context": "UN headquarters New York contextual file photo, not Syrian post or strike; published January 10 2023"
+  },
+  "transformations": [
+    "Exact editorial paragraphs, story images and source links preserved in existing native edition design",
+    "Email transport/footer, duplicate promotional copy and raw unsubscribe token omitted",
+    "No On This Day in source; absent from dated page",
+    "Trivia answer C, Phobos explicitly present in sent source, displayed ungraded with source link",
+    "Poll preserves sent mailto replies and no automatic tally disclosure; no votes submitted",
+    "Signup form/script restored byte-for-byte from generated template"
+  ]
+}

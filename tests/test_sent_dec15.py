@@ -42,9 +42,9 @@ class Dec15SourceIntegrity(unittest.TestCase):
  def test_archive_order_and_adjacent_navigation(self):
   for name in ['index.html','archive.html']:
    text=(ROOT/name).read_text();cfg=read_config(text)
-   self.assertEqual([e['url'] for e in cfg['editions'][:2]],['editions/2026-12-16.html','editions/2026-12-15.html'])
+   self.assertEqual([e['url'] for e in cfg['editions'] if e['url'] in ['editions/2026-12-16.html','editions/2026-12-15.html']],['editions/2026-12-16.html','editions/2026-12-15.html'])
    p=BeautifulSoup(text,'html.parser')
-   self.assertEqual([a['href'] for a in p.select('#edition-grid .card-link')[:3]],['editions/2026-12-16.html','editions/2026-12-15.html','editions/2026-12-14.html'])
+   self.assertEqual([a['href'] for a in p.select('#edition-grid .card-link') if a['href'] in ['editions/2026-12-16.html','editions/2026-12-15.html','editions/2026-12-14.html']],['editions/2026-12-16.html','editions/2026-12-15.html','editions/2026-12-14.html'])
   for date,expected in [('14','15'),('15','14'),('16','15')]:
    p=BeautifulSoup((ROOT/f'editions/2026-12-{date}.html').read_text(),'html.parser')
    self.assertTrue(p.select_one('.ed-nav').find('a',href=f'2026-12-{expected}.html'))

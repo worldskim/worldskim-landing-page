@@ -25,9 +25,9 @@ class SentEdition(unittest.TestCase):
   self.assertNotIn('*|UNSUB|*',str(p))
   for name in ['index.html','archive.html']:
    text=(ROOT/name).read_text();cfg=read_config(text)
-   self.assertEqual(cfg['editions'][0]['url'],'editions/2026-12-16.html')
+   self.assertIn('editions/2026-12-16.html',[e['url'] for e in cfg['editions']])
    doc=BeautifulSoup(text,'html.parser')
-   self.assertEqual(doc.select_one('#edition-grid .card-link')['href'],'editions/2026-12-16.html')
+   self.assertIsNotNone(doc.select_one('#edition-grid .card-link[href="editions/2026-12-16.html"]'))
    self.assertTrue(doc.select_one('#edition-grid img')['src'])
  def test_missing_answer_key_not_fabricated(self):
   p=BeautifulSoup((ROOT/'editions/2026-12-16.html').read_text(),'html.parser')
