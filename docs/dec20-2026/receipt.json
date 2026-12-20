@@ -1,0 +1,31 @@
+{
+  "id": "01a2930b-e871-7051-bc6e-fcd43eaed98e",
+  "name": "World Skim | 2026-12-20",
+  "subject": "Jeddah\u2019s Drone Strike, France\u2019s Street Protests, and Costa Rica\u2019s Extradition",
+  "status": "complete",
+  "started": 1797775502,
+  "sent": 1797775518,
+  "num_sent": 2806,
+  "provider": "BigMailer",
+  "brand": "01982f03-930f-4375-bf39-d5563d97800b",
+  "connection_id": "RoK2GDcnrDvLaq2TjZo4Aw",
+  "html_sha256": "4171ea067ab211ade5657a159a345c9f6e10a1e96fe690e8c62fb8ccff69c117",
+  "content_digest": "sha256:b02c0c9225ae92a824e69d0cd38650c5adce137ee0d7ac4028d051679e2e1eed",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/factories-with-smoke-under-cloudy-sky-6xeDIZgoPaw",
+    "author": "Patrick Hendry",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-20",
+    "context": "Industrial refinery, contextual file photo, not Khazeen Gas Company or the Jeddah attack"
+  },
+  "transformations": [
+    "Exact editorial paragraphs, introduction, story images and source links preserved in existing native edition design",
+    "Email transport/footer, duplicate promotional copy and raw unsubscribe token omitted",
+    "No On This Day in source; absent from dated page",
+    "Trivia answer A, Israel and Syria explicitly present in sent source, displayed ungraded with source link",
+    "Poll preserves sent mailto replies and no automatic tally disclosure; no votes submitted",
+    "Signup form/script restored byte-for-byte from generated template"
+  ]
+}
