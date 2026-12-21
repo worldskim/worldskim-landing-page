@@ -1,0 +1,31 @@
+{
+  "id": "01a2988f-07c0-75cd-b33a-b2a86032dfff",
+  "name": "World Skim | 2026-12-21",
+  "subject": "Ukraine\u2019s Bridge Strikes, Congo\u2019s Care Crisis, and Malaysia\u2019s Coalition Split",
+  "status": "complete",
+  "started": 1797861919,
+  "sent": 1797861936,
+  "num_sent": 2907,
+  "provider": "BigMailer",
+  "brand": "01982f03-930f-4375-bf39-d5563d97800b",
+  "connection_id": "RoK2GDcnrDvLaq2TjZo4Aw",
+  "html_sha256": "aba235e8e0c12a304e8287d08ebc6420792cf80ae1a6df94e8aaafdda90cdbbe",
+  "content_digest": "sha256:dc00078228a0399a24c1ca14bce24f6448fff4d3c735f2adc3b3a66519b98eaf",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1697434461257-f3565129f7f7?auto=format&fit=crop&w=1200&h=675&q=85",
+    "original_url": "https://unsplash.com/photos/a-building-with-a-blue-and-yellow-flag-hanging-from-its-side-amupk0EReiw",
+    "author": "Eugenia Pan\u2019kiv",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-21",
+    "context": "Kyiv, Ukraine. Contextual file photo, not the Kerch Bridge or the latest strike"
+  },
+  "transformations": [
+    "Exact editorial paragraphs, introduction, story images and source links preserved in existing native edition design",
+    "Email transport/footer, duplicate promotional copy and raw unsubscribe token omitted",
+    "No On This Day in source; absent from dated page",
+    "Trivia answer A, Barisan Nasional explicitly present in sent source, displayed ungraded with source link",
+    "Poll preserves sent mailto replies and no automatic tally disclosure; no votes submitted",
+    "Signup form/script restored byte-for-byte from generated template"
+  ]
+}
