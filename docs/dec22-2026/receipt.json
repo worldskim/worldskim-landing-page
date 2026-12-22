@@ -1,0 +1,30 @@
+{
+  "id": "207567356374812410",
+  "account_id": "2881126",
+  "name": "Copy of World Skim | 2026-12-22",
+  "status": "sent",
+  "started_at": "2026-12-22 15:30:17",
+  "finished_at": "2026-12-22 15:32:10",
+  "subject": "Israel's Reset, Chip Controls, and AI's Detour",
+  "num_sent": 1709,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "0faa5edf7256b0b3605ada62b62a1bdf6820e31cc043a768fa4f990d19be07fa",
+  "content_digest": "sha256:ba1386cb69078f529bd8bf7392ada37d66de93b62819742d250277de44e5ec33",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1519922838705-9d6cb8bcfaea?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/photo-of-capital-hill-washington-dc-oN_cUY1v7hs",
+    "author": "Andy Feliciotti",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-22"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed contextual Capitol cover added",
+    "ESP transport/footer and invalid personalized unsubscribe token omitted; existing site footer/signup preserved",
+    "Extra Bits and On This Day present in source retained; no poll or multiple-choice options in source, no invented interactions",
+    "Exact explicit trivia question/answer/link displayed ungraded",
+    "Reconciled current main c75d711 signup migration; current form retained byte-for-byte"
+  ]
+}
