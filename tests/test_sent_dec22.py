@@ -59,5 +59,6 @@ class Dec22SourceIntegrity(unittest.TestCase):
   self.assertTrue(self.page.select_one('.ed-nav').find('a',href='2026-12-21.html'))
  def test_internal_anchors_and_current_signup(self):
   for a in self.page.select('a[href^="#"]'):self.assertIsNotNone(self.page.find(id=a['href'][1:]),a['href'])
+  ids=[x['id'] for x in self.page.select('[id]')];self.assertEqual(len(ids),len(set(ids)))
   previous=(ROOT/'editions/2026-12-21.html').read_text()
   self.assertEqual(re.findall(r'<form\b.*?</form>',(ROOT/'editions/2026-12-22.html').read_text(),re.S),re.findall(r'<form\b.*?</form>',previous,re.S))
