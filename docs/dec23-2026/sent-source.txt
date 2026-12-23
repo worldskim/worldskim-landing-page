@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Ukraine’s Christmas Truce, Manila’s New VP, and the Chip Selloff</title>
+
+<style>
+			@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+
+</style>
+<meta name="robots" content="noindex, nofollow"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<!-- DEFAULT RULES 2026-12-22: No images. Fill every news slot with fresh substantive reporting. Replace each example.invalid/source URL with the exact original article used, and verify the final destination. Use natural inline claim phrases, not publisher-name anchors. Utility/legal links keep their intended function. Replace all placeholders before any separately authorized release. -->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: mistletoe sets a genome record, and the holiday storm disrupts U.S. travel.</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="19801" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="207654260064650464">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<span style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">Ukraine’s Christmas Truce, Manila’s New VP, and the Chip Selloff</span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Wednesday, December 23, 2026 · 6 min read</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;"></p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a builder-link-id="19802" href="mailto:?subject=World%20Skim&amp;body=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Email">Email</a> · <a builder-link-id="19803" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Facebook" data-link-id="207654260078281953">Facebook</a> · <a builder-link-id="19804" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="X" data-link-id="207654260089816292">X</a> · · <a builder-link-id="19805" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="LinkedIn" data-link-id="207654260101350644">LinkedIn</a> · <a builder-link-id="19806" href="https://www.reddit.com/submit?url=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Reddit" data-link-id="207654260113933557">Reddit</a> · <a builder-link-id="19807" href="https://wa.me/?text=https%3A%2F%2Fworldskim.com" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="WhatsApp" data-link-id="207654260125467895">WhatsApp</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">In Today's Edition</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">1.</span>  <a builder-link-id="19808" href="#big-read-1" style="color:#132D30;text-decoration:none;">Ukraine Faces Deadly Strikes Before Christmas Ceasefire</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">2.</span>  <a builder-link-id="19809" href="#big-read-2" style="color:#132D30;text-decoration:none;">Philippines Confirms Sotto As Vice President</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">3.</span>  <a builder-link-id="19810" href="#big-read-3" style="color:#132D30;text-decoration:none;">Chip Selloff Travels From Asia To Wall Street</a></td>
+</tr>
+<tr>
+<td style="padding:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;">Plus: <a builder-link-id="19811" href="#world-view" style="color:#006B5E;font-weight:700;text-decoration:none;">World View</a> · <a builder-link-id="19812" href="#need-to-know" style="color:#006B5E;font-weight:700;text-decoration:none;">Need to Know</a> · <a builder-link-id="19813" href="#money-markets" style="color:#006B5E;font-weight:700;text-decoration:none;">Money &amp; Markets</a> · <a builder-link-id="19814" href="#future-frontiers" style="color:#006B5E;font-weight:700;text-decoration:none;">Future Frontiers</a> · <a builder-link-id="19815" href="#the-score" style="color:#006B5E;font-weight:700;text-decoration:none;">The Score</a> · <a builder-link-id="19816" href="#life-culture" style="color:#006B5E;font-weight:700;text-decoration:none;">Life &amp; Culture</a> · <a builder-link-id="19817" href="#deep-dive" style="color:#006B5E;font-weight:700;text-decoration:none;">Deep Dive</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">The Big Read</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<h3 id="big-read-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Ukraine Faces Deadly Strikes Before Christmas Ceasefire</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">For Ukrainian families, the hours before a planned Christmas truce brought shattered homes and emergency blackouts. Ukrainian authorities said Russian missile attacks <a builder-link-id="19818" href="https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260166362363">killed 10 people</a>, including a mother and her daughters, aged 11 and 13. Dozens were injured as strikes hit cities before the U.S.-mediated pause.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Authorities reported two deaths in Kyiv and seven in Zaporizhzhia; a woman was killed in Dnipropetrovsk on Tuesday. Police said the <a builder-link-id="19819" href="https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260178945276">attack on Kyiv damaged homes, a school and a preschool</a>. Emergency power outages compounded the disruption. One grandmother described her granddaughter suffering minor injuries from flying glass inside their apartment.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="big-read-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Philippines Confirms Sotto As Vice President</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The Philippines has a new vice president. Both chambers of Congress <a builder-link-id="19820" href="https://www.rappler.com/philippines/tito-sotto-new-vice-president/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260190479614">confirmed Vicente “Tito” Sotto III on Wednesday</a>, six days after Sara Duterte was convicted and removed in an impeachment trial. President Ferdinand Marcos Jr. nominated the veteran senator to fill the vacancy.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Sotto will serve <a builder-link-id="19821" href="https://www.rappler.com/philippines/tito-sotto-new-vice-president/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260203062527">through the remainder of the term in June 2028</a>. Senate President Win Gatchalian welcomed the appointment, describing him as experienced and a unifier.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="big-read-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Chip Selloff Travels From Asia To Wall Street</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Tuesday's completed trading sessions showed semiconductor anxiety crossing borders. South Korea's <a builder-link-id="19822" href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260214596864">Kospi closed down 2.21%</a>, while Japan's Nikkei 225 fell 0.69%. Samsung Electronics lost 3.34%, SK Hynix dropped 5.17%, and Taiwan's TSMC declined 2.28% as investors assessed tighter American export restrictions.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">On Wall Street, the <a builder-link-id="19823" href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260230325505">Nasdaq closed 1.08% lower at 24,745.98</a>, ending a four-day winning streak. The S&amp;P 500 fell 0.42% to 7,318.07, while the Dow slipped 0.04% to 49,781.23. These are December 22 closing figures, not live Wednesday prices.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">The Briefing</p>
+<p style="margin:4px 0 0;font:14px Arial,Helvetica,sans-serif;color:#52675D;">The rest of the world, one line at a time.</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="world-view" id="world-view" href=""></a>World View</p>
+<p data-news-category="World View" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Ukraine Faces Deadly Strikes Before Christmas Ceasefire:</b> The <a builder-link-id="19824" href="https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260247102722">48-hour ceasefire was scheduled to begin late Wednesday</a>. Moscow said its strikes targeted military-related facilities and infrastructure. Russian authorities also reported a large Ukrainian drone assault, with restrictions at Moscow airports. Those competing accounts arrived while civilians were still assessing the damage.</p>
+<p data-news-category="World View" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Nigeria Weighs Where Expelled Families Can Go:</b> Nigeria is <a builder-link-id="19825" href="https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260257588483">in talks with Niger and Chad</a> after expulsions brought thousands across the border, many from the Mahamid Arab community.</p>
+<p data-news-category="World View" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Border Tensions Rise After Paktika Strikes:</b> Pakistani officials said <a builder-link-id="19826" href="https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260268074244">two sites were targeted in Afghanistan</a>. Afghan officials reported civilian deaths, highlighting how sharply the accounts diverge.</p>
+<p data-news-category="World View" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>South Sudan Famine Risk Could Peak Before Lean Season:</b> The UN food agency pledged to mobilize aid as <a builder-link-id="19827" href="https://www.cnbcafrica.com/2026/un-food-agency-chief-pledges-action-to-stop-famine-reaching-parts-of-south-sudan" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260280657158">famine risk rises in three areas of Jonglei</a>. Reaching families remains difficult amid fighting and aid cuts.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="need-to-know" id="need-to-know" href=""></a>Need to Know</p>
+<p data-news-category="Need to Know" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. Holiday Storm Disrupts Roads And Flights:</b> A storm stretching more than 1,000 miles is colliding with the Christmas travel rush. Officials said a <a builder-link-id="19828" href="https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260295337223">tornado near Evadale, Texas, killed one person</a> and damaged as many as 150 homes. In the north, blizzard conditions forced Iowa to close more than 200 miles of interstate.</p>
+<p data-news-category="Need to Know" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. Measles Plan Leaves Delivery Questions Open:</b> The CDC has outlined a strategy to stop continuing measles transmission, but key delivery details remain missing. The <a builder-link-id="19829" href="https://www.pbs.org/newshour/health/cdc-releases-a-measles-response-plan-short-on-specifics" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260306871565">plan emphasizes vaccination, community trust and better tracking</a>, alongside preparedness and efforts to stop outbreaks abroad. Cost and implementation details are expected in February.</p>
+<p data-news-category="Need to Know" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>American Red Cross Challenges Headquarters Sale:</b> A Washington property agreement has become a dispute over presidential influence and public assets. The Trump administration <a builder-link-id="19830" href="https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260318405903">agreed to sell the American Red Cross headquarters property for $25 million</a> to Trump's presidential library foundation. District records assess the city-block property at $111.8 million for 2027.</p>
+<p data-news-category="Need to Know" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Advocates Challenge U.S. Policy on Somali Refugees:</b> Organizations that work with refugees <a builder-link-id="19831" href="https://refugeerights.org/news-resources/refugee-and-immigrant-rights-organizations-sue-trump-vance-administration-over-unlawful-directive-targeting-somali-refugees-for-mass-deportation" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260330988816">sued to stop the directive in Massachusetts</a>. Their claims are before the court, not a ruling on the policy.</p>
+<p data-news-category="Need to Know" data-news-slot="5" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. Discloses Ruling on Intelligence Searches:</b> A U.S. surveillance court found <a builder-link-id="19832" href="https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260342523153">some FBI search procedures unlawful</a>. The decision concerns when investigators can search information gathered under a foreign intelligence law.</p>
+<p data-news-category="Need to Know" data-news-slot="6" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. States Win Family Planning Funding Ruling:</b> A Maryland federal court <a builder-link-id="19833" href="https://www.mass.gov/news/ag-campbell-wins-lawsuit-against-trump-administration-protecting-title-x-family-planning-services" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260354057490">blocked conditions on a federal family planning program</a> after a coalition led in part by Massachusetts challenged them.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="money-markets" id="money-markets" href=""></a>Money &amp; Markets</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. Consumer Confidence Falls Short:</b> American consumers sounded less confident in December. The Conference Board's <a builder-link-id="19834" href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260368737555">index fell to 92.2 from November's 102.4</a>, missing the 103.3 economists expected. Separately, Wolfe Research said card spending had slowed without collapsing. Its visits to more than 50 stores in Chicago and Dallas-Fort Worth found retailers increasing promotions before Christmas.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Oil Pulls Back After Middle East Price Spike:</b> <a builder-link-id="19835" href="https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260379223316">Crude futures eased on Wednesday</a> after a sharp prior-session rise fueled by regional violence. The figures are from early trading, not a close.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Capital One Seeks Bigger Role in Online Car Sales:</b> <a builder-link-id="19836" href="https://www.wardsauto.com/news/capital-one-to-buy-auto-retailer-carscom-for-nearly-1b-in-all-cash-deal/886513/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260392854806">The planned Cars.com acquisition</a> would combine a U.S. digital vehicle marketplace with one of the country’s auto-financing platforms.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>U.S. Bonds Balance Oil Risk and Demand for Safety:</b> <a builder-link-id="19837" href="https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260409632025">Treasury yields were subdued Tuesday</a> as a jump in oil prices competed with buying interest during an equity retreat.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="future-frontiers" id="future-frontiers" href=""></a>Future Frontiers</p>
+<p data-news-category="Future Frontiers" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>SpaceX Recovers Both Rocket Stages In One Mission:</b> SpaceX brought Starship back to its Texas launch tower Tuesday, completing the <a builder-link-id="19838" href="https://theprint.in/world/spacexs-starship-lands-in-texas-completing-first-full-recovery-of-orbital-rocket/3134078/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260424312090">first recovery of both stages of an orbital rocket in one mission</a>, Reuters reported. The upper stage returned after 22 hours in orbit, following the booster's Monday recovery. The catches were sequential, not simultaneous.</p>
+<p data-news-category="Future Frontiers" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Mistletoe Sets A Genome Assembly Record:</b> European mistletoe has a new distinction beyond Christmas decorations: the <a builder-link-id="19839" href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260435846430">largest genome fully sequenced and assembled</a>. Its 94 billion DNA letters exceed the previous assembly record held by the South American lungfish. The work forms part of a project to read genomes across Britain and Ireland.</p>
+<p data-news-category="Future Frontiers" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>NASA Demonstrates a Tool for Spotting Faint Worlds:</b> Roman’s coronagraph <a builder-link-id="19840" href="https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260447380768">met its technology milestone</a> by suppressing starlight. The result demonstrates the instrument, not a newly discovered planet.</p>
+<p data-news-category="Future Frontiers" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>NASA Reconnects With Voyager 1’s Science Instruments:</b> The Deep Space Network <a builder-link-id="19841" href="https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260458915105">received science data from Voyager 1 again</a>. The Dec. 19 transmission ended a pause of more than a month.</p>
+<p data-news-category="Future Frontiers" data-news-slot="5" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Researchers Aim to Improve Coastal Flood Forecasting:</b> A new study <a builder-link-id="19842" href="https://www.nature.com/articles/s41467-026-79977-6" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260469400866">tested corrections for extreme coastal water levels</a> across 145 tide gauges, reducing how much a global model underestimated them.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="the-score" id="the-score" href=""></a>The Score</p>
+<p data-news-category="The Score" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Adams Returns To Practice Before Christmas Matchup:</b> Davante Adams took a step toward returning for the Los Angeles Rams, joining <a builder-link-id="19843" href="https://www.foxsports.com/articles/nfl/rams-ready-to-welcome-davante-adams-back-for-mustwin-games-just-like-they-hoped-for" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260484080947">Tuesday's walk-through on a limited basis</a>. The receiver missed eight games after tearing his hamstring in October and undergoing surgery. His participation did not confirm that he would play against Seattle on Christmas night.</p>
+<p data-news-category="The Score" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Bucks Change Front-Office Leadership:</b> <a builder-link-id="19844" href="https://nypost.com/2026/12/22/sports/bucks-fire-suspended-gm-jon-horst-in-midst-of-ugly-start-to-season/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260495615286">Jon Horst is out as Milwaukee’s general manager</a>. The owners said the move followed a broader review of the franchise’s direction.</p>
+<p data-news-category="The Score" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Detroit’s Shooting Carries It Past Oklahoma City:</b> The Pistons made 20 three-pointers in <a builder-link-id="19845" href="https://www.foxsports.com/articles/nba/pistons-beat-the-thunder-127117-in-a-matchup-of-shorthanded-teams" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260507149624">a 127–117 win over the Thunder</a>, with both teams missing players.</p>
+<p data-news-category="The Score" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>New England Hands Kansas City a Home Loss:</b> The Patriots <a builder-link-id="19846" href="https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-chiefs-on-monday-night-football" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260519732538">beat the Chiefs 23–20 on the road</a>, a Monday night upset led by backup quarterback Tommy DeVito.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="life-culture" id="life-culture" href=""></a>Life &amp; Culture</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Zelda Trailer Brings Hyrule To Live Action:</b> Sony has released the <a builder-link-id="19847" href="https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260533364029">first trailer for its live-action “The Legend of Zelda” adaptation</a>. Benjamin Evan Ainsworth plays Link and Bo Bragason plays Zelda, with Wes Ball directing. The film is scheduled to reach theaters April 30, taking Nintendo's fantasy setting into a different storytelling format.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Domestic Box Office Crosses $10 Billion:</b> The <a builder-link-id="19848" href="https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260544898368">domestic box office passed $10 billion on December 22</a>, its first crossing of that threshold since 2019. This is a North American ticket-sales milestone, not a global total. Annual domestic receipts had remained below $9 billion in each of the previous three years.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Fisher Stevens Closes His Timberlake Documentary:</b> <a builder-link-id="19849" href="https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260557481282">The final installment airs Dec. 23</a>. Stevens discusses how casting Timberlake in “Palmer” led to the documentary.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="4" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Hollywood Loses Clint Eastwood at 96:</b> <a builder-link-id="19850" href="https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260566918468">The filmmaker died Tuesday in Carmel, California</a>. Eastwood helped shape the Western on screen and later won Oscars as a director.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="5" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><b>Wuthering Heights Soundtrack Credits Draw Dispute:</b> <a builder-link-id="19851" href="https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260576355655">Charli xcx denied Sky Ferreira’s claims</a> over “Chains of Love,” after a disagreement over credit resurfaced publicly.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;"><a name="deep-dive" id="deep-dive" href=""></a>Deep Dive</p>
+<h3 style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Chip Restrictions Reach Beyond American Suppliers</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The chip-control debate extends beyond which American processors can reach China. After the <a builder-link-id="19852" href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" data-link-id="207654260588938569">House passed the package Monday</a>, Dutch equipment maker ASML warned about servicing obligations and wider supply chains. South Korean brokerage Mirae Asset Securities said provisions also restrict equipment exports to China by U.S. allies, broadening the potential exposure.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">ASML said restrictions <a builder-link-id="19853" href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260597327180">could impair its ability to service customers in China</a>, put intellectual property and expertise at risk, and accelerate alternatives. It also warned of worsening shortages across multiple economies. These are company warnings, not established outcomes. ASML still plans a 30% increase in DUV immersion capacity in 2027 and is exploring further expansion.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Your takeaway: Separate access risk, supply-chain risk and financing risk. Alongside the policy debate, <a builder-link-id="19854" href="https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260606764368">S&amp;P cut Nvidia's rating one notch to AA-</a>, citing potential export-control violations and ongoing investigations. Nvidia remains high investment grade, and investigations do not prove violations. Higher financing costs or wider sector effects are possibilities, not settled results. For businesses planning AI investment, the useful questions concern legal supply, continued equipment support and funding terms, rather than assuming chip availability alone determines the bill.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:0 40px;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:22px 24px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">Extra Bits</p>
+<p style="margin:0 0 8px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Your takeaway: <a builder-link-id="19855" href="https://theprint.in/world/spacexs-starship-lands-in-texas-completing-first-full-recovery-of-orbital-rocket/3134078/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260615152977">Recovering both stages</a> advances the engineering case for full reuse, which SpaceX hopes will lower launch costs. It does not yet tell satellite customers what routine service will cost or how quickly recovered hardware can fly again. Recovery is the demonstrated result; cheaper launches remain the objective.</p>
+<p style="margin:0 0 8px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Your takeaway: This is a <a builder-link-id="19856" href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260626687315">record for a completed genome assembly</a>, not the largest genome known to exist. Some organisms have bigger genomes that remain unassembled. Nor does the sequence solve cultivation: Kew reports that 80% of its attempts to grow mistletoe fail.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a builder-link-id="19857" href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="19858" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207654260639270228">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading. Your next briefing arrives tomorrow morning with the stories shaping the world, explained in a clear daily briefing.</p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="19859" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="207654260648707413">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. We explain the biggest stories and bring you quick updates from around the world.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="19860" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="207654260660241750">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"> ·  <a builder-link-id="19861" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="207654260670727512">Past editions</a>  ·  <a builder-link-id="19862" href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="19863" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207654260684359002" data-link-type="unsubscribe">Unsubscribe</a> · <a builder-link-id="19864" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207654260693796187">Privacy policy</a> · <a builder-link-id="19865" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207654260706379100">Terms</a> · <a builder-link-id="19866" href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="207654260717913437">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>

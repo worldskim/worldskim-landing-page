@@ -1,0 +1,30 @@
+{
+  "id": "207648562110006782",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-23",
+  "status": "sent",
+  "started_at": "2026-12-23 14:02:13",
+  "finished_at": "2026-12-23 14:13:51",
+  "subject": "Ukraine\u2019s Christmas Truce, Manila\u2019s New VP, and the Chip Selloff",
+  "num_sent": 1794,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "476bc3f96188b7e6e28d5fe092b8aeb50d8fdcacd6406311d6cf94e680ff5b48",
+  "content_digest": "sha256:99e3c3f766319303442cd03d41eeace930106a2b68450f146a868bc1b46cdb52",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1645978276319-1ab054c243bc?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-yellow-flag-flying-on-top-of-a-tall-pole-32c_lBEJ0S4",
+    "author": "Leonhard Niederwimmer",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-23"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed contextual Ukrainian-flag cover added",
+    "ESP transport/footer and invalid personalized unsubscribe token omitted; existing site footer/signup preserved",
+    "Extra Bits retained; no On This Day, trivia or poll in source, so those inherited sections removed",
+    "Latest trivia utility points to actual December 22 trivia, not an invented December 23 section",
+    "Reconciled current main 65a68b0; existing signup forms retained byte-for-byte"
+  ]
+}
