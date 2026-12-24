@@ -1,0 +1,31 @@
+{
+  "id": "207744280046863632",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-24",
+  "status": "sent",
+  "started_at": "2026-12-24 15:01:45",
+  "finished_at": "2026-12-24 15:10:37",
+  "subject": "Hormuz Claims, Serbia\u2019s New Mandate, and Kyiv\u2019s Christmas Ballet",
+  "email_id": "207744280063640864",
+  "num_sent": 2207,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "54b3306bc381200310c7c92db197bb8462cbdb77a102be91e9b3d34e99ecedce",
+  "content_digest": "sha256:c85e3931ee24c41c30699710ea9c440888a289176cfd81fd57156c9177230138",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1518527989017-5baca7a58d3c?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-photography-of-tanker-ship--subrrYxv8A",
+    "author": "Shaah Shahidh",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-24"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed illustrative tanker file photograph added, not a documented Hormuz incident",
+    "ESP transport/footer and invalid personalized unsubscribe token omitted; existing site footer/signup preserved",
+    "What To Watch replaces absent Extra Bits; no On This Day, trivia or poll in source",
+    "Latest trivia utility points to actual December 22 trivia",
+    "Reconciled current main 4e318de; existing signup forms retained byte-for-byte"
+  ]
+}

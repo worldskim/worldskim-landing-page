@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Hormuz Claims, Serbia’s New Mandate, and Kyiv’s Christmas Ballet</title>
+
+<style>
+			@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+
+</style>
+<meta name="robots" content="noindex, nofollow"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: Japan’s spending plans, a cricket injury setback and a more reproducible superconductivity experiment.</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="-1" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="207748602353681820">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<a builder-link-id="-2" href="#story-1" style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">Hormuz Claims, Serbia’s New Mandate, and Kyiv’s Christmas Ballet</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">December 24, 2026 · 9 min read</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;"></p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a href="mailto:?subject=Hormuz%20Claims%2C%20Serbia%E2%80%99s%20New%20Mandate%2C%20and%20Kyiv%E2%80%99s%20Christmas%20Ballet&amp;body=Forward%20this%20World%20Skim%20edition%20to%20a%20friend%20from%20your%20inbox." style="color:#006B5E;text-decoration:underline;">Share by email</a> · <a builder-link-id="-3" href="https://worldskim.com/archive.html" style="color:#006B5E;text-decoration:underline;" data-link-id="207748602367313310">Past editions</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">In Today's Edition</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">1.</span>  <a builder-link-id="-4" href="#story-1" style="color:#132D30;text-decoration:none;">Hormuz’s Latest Claims Need a Clear Caveat</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">2.</span>  <a builder-link-id="-5" href="#story-2" style="color:#132D30;text-decoration:none;">Serbia’s Student Movement Moves Toward Governing</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">3.</span>  <a builder-link-id="-6" href="#story-3" style="color:#132D30;text-decoration:none;">Kyiv Brings Its Own Christmas Story to the Stage</a></td>
+</tr>
+<tr>
+<td style="padding:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;">Plus: <a builder-link-id="-7" href="#world-view" style="color:#006B5E;font-weight:700;text-decoration:none;">World View</a> · <a builder-link-id="-8" href="#need-to-know" style="color:#006B5E;font-weight:700;text-decoration:none;">Need to Know</a> · <a builder-link-id="-9" href="#money-markets" style="color:#006B5E;font-weight:700;text-decoration:none;">Money &amp; Markets</a> · <a builder-link-id="-10" href="#future-frontiers" style="color:#006B5E;font-weight:700;text-decoration:none;">Future Frontiers</a> · <a builder-link-id="-11" href="#the-score" style="color:#006B5E;font-weight:700;text-decoration:none;">The Score</a> · <a builder-link-id="-12" href="#life-culture" style="color:#006B5E;font-weight:700;text-decoration:none;">Life &amp; Culture</a> · <a builder-link-id="-13" href="#deep-dive" style="color:#006B5E;font-weight:700;text-decoration:none;">Deep Dive</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">The Big Read</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<h3 id="story-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Hormuz’s Latest Claims Need a Clear Caveat</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Iran’s military says more tankers struck mines near the Strait of Hormuz overnight into Thursday. The crucial distinction is between an announcement and an independently established incident: <a builder-link-id="-14" href="https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602398770595">Euronews reported the Iranian account</a> but said it could not independently verify the accompanying imagery. Iran International likewise <a builder-link-id="-15" href="https://www.iranintl.com/en/202612243822" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602408207780">reported no immediate independent confirmation</a> of the Iranian accounts. The reported vessel totals should not be treated as a verified count of damaged ships.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">That uncertainty is part of the story, not a footnote. The reports describe a contested waterway in which Tehran says ships must follow its passage requirements, while a separate U.S. naval campaign has targeted attempts to leave Iranian ports. <a builder-link-id="-16" href="https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602419742121">The U.S. military’s account of disabling a cargo ship on Tuesday</a> concerns a different event; it does not corroborate Iran’s latest mine claims. For now, the useful questions are which vessels can be identified, what their operators confirm and what maritime authorities establish independently. Claims about an oil-price shock or a new shipping shutdown need their own evidence.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Serbia’s Student Movement Moves Toward Governing</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Serbia’s parliament speaker has <a builder-link-id="-17" href="https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602431276459">asked former central bank governor Dejan Soskic to form a government</a>, moving the student-backed election winners toward taking office. The mandate followed the movement’s choice of Soskic on Wednesday. He is a candidate to lead the next government, not yet a prime minister with an approved Cabinet: parliament must still vote on his proposed team.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The movement won October’s election after a long anticorruption protest campaign. Its next test is to turn that demand for change into a governing programme and functioning institutions. <a builder-link-id="-18" href="https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602441762220">Soskic has yet to present that programme</a>. He led the central bank from 2010 to 2012 and resigned over changes he said compromised its independence. His next role would put institutional reform at the centre of government. Serbia is also balancing its European Union membership ambitions with longstanding ties to Moscow, while dealing with the aftermath of this month’s deadly explosives-factory blast. Its cause remains unresolved.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Kyiv Brings Its Own Christmas Story to the Stage</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">A new ballet about Mykola Leontovych, the composer behind the melody known internationally as “Carol of the Bells,” is <a builder-link-id="-19" href="https://www.investing.com/news/world-news/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone-5103328" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602452247981">set to premiere at Kyiv’s National Opera on Christmas Eve</a>. “Shchedryk: One Song, Millions of Lives” reaches the stage weeks after a Russian drone strike damaged the opera house. Many of the dancers were inside when the December 2 attack struck outside the building.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The work draws on a Ukrainian folk song whose four-note motif travelled far beyond the country. For the production’s organisers, the premiere is also a way to introduce Ukraine through its culture, rather than only through the war. <a builder-link-id="-20" href="https://www.investing.com/news/world-news/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone-5103328" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602461685167">Reuters’ reporting describes disrupted rehearsals and an injured dancer</a> whose costume the team has kept in the hope of her return. Leontovych based his choral work on a Ukrainian New Year’s folk song; the familiar English lyrics came later. The organisers hope to take the production abroad, extending the cultural mission of a Christmas Eve opening that was still forthcoming in the report.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">The Briefing</p>
+<p style="margin:4px 0 0;font:14px Arial,Helvetica,sans-serif;color:#52675D;">More of the day’s developments, with the context that matters.</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="world-view" name="world-view" href=""></a>World View</p>
+<p data-news-category="World View" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Chad’s Exiles Seek Guarantees.</strong> Opposition figures told Reuters they are <a builder-link-id="-21" href="https://theprint.in/world/chads-exiled-opposition-figures-wary-of-congo-mediation-push/3135588/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602476365233">wary of a renewed Congo-led effort to bring them home</a> without clear protections. They want an agreed mediation mandate, ways to monitor commitments and security guarantees. The arrest of former prime minister Succes Masra after his own return has deepened their distrust, although he was later pardoned. A Chadian Senate official called the initiative an open hand; a government spokesperson did not answer questions about the concerns.</p>
+<p data-news-category="World View" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Japan Defends Its Drone Pivot.</strong> Tokyo’s defence ministry <a builder-link-id="-22" href="https://www.asahi.com/ajw/articles/17160195" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602484753846">defended plans for a smaller navy supported by more unmanned systems</a> on Thursday, citing manpower constraints. Former officials question whether drones can replace conventional ships’ work protecting sea lanes and supporting allies. Responding to that criticism of last week’s strategy, the ministry said it would retire some older warships sooner, introduce frigates needing smaller crews and use unmanned systems alongside conventional vessels.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="need-to-know" name="need-to-know" href=""></a>Need to Know</p>
+<p data-news-category="Need to Know" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Tokyo Derailment Under Investigation.</strong> A commuter train <a builder-link-id="-23" href="https://www.asahi.com/ajw/articles/17156258" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602496288184">derailed on the Keisei Oshiage Line on Wednesday morning</a>, injuring passengers and prompting an evacuation. Japan’s transport-safety investigators went to the scene, where two cars of the eight-car train had left the tracks. The incident disrupted connected lines, including services toward Haneda Airport. Those disruptions were reported on Wednesday; travellers should check their operator’s current service notices rather than rely on yesterday’s operating picture.</p>
+<p data-news-category="Need to Know" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Japan’s Birth Estimate Is Not the Final Count.</strong> An Asahi Shimbun analysis <a builder-link-id="-24" href="https://www.asahi.com/ajw/articles/17156256" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602505725370">projects another annual low in births to Japanese nationals in Japan</a>, while suggesting the pace of decline has slowed. Its estimate draws on preliminary data through October and points to a modest increase in marriages. The government has delayed finalising a broader population strategy until March while awaiting projections that include foreign residents. Final annual birth statistics are expected next year.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="money-markets" name="money-markets" href=""></a>Money &amp; Markets</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Japan Plans a Record Budget.</strong> Prime Minister Sanae Takaichi <a builder-link-id="-25" href="https://www.asahi.com/ajw/articles/17158783" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602518308285">outlined a larger fiscal 2027 spending plan</a> on Wednesday, pointing to stronger tax receipts as a way to contain new borrowing. Rising debt-service and defence costs contribute to the increase, as does shifting spending from supplementary budgets into the initial budget. That accounting change makes a simple headline comparison misleading. Cabinet approval is planned for Friday, not already complete.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Better Ratings, Still a Refinancing Test.</strong> Recent upgrades have improved the outlook for several African governments, but <a builder-link-id="-26" href="https://www.streetinsider.com/Reuters/Africas+ratings+upgrades+face+2027+test+as+debt+bills+mount/27508741.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602526696895">Reuters’ examination of their 2027 debt burden</a> finds that cheaper borrowing is not guaranteed. Kenya, Ghana, Egypt, Nigeria and South Africa are among those benefiting from upgrades. Repayments and domestic interest costs still shape what is left for public services, while global risk aversion can quickly squeeze market access. Analysts expect borrowing opportunities to continue, but warn they may come at a higher cost.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="future-frontiers" name="future-frontiers" href=""></a>Future Frontiers</p>
+<p data-news-category="Future Frontiers" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>A Superconductivity Result With an Important Condition.</strong> Max Planck researchers <a builder-link-id="-27" href="https://www.mpg.de/27158329/superconductivity-in-high-pressure-hydrides-confirmed-near-the-ice-point" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602538231232">reported reproducible superconducting behaviour in lanthanum-scandium hydrides</a> near the freezing point of water using more controlled sample preparation. The material still requires extreme pressure. This is progress in making a difficult laboratory result repeatable, not a room-temperature cable ready for the power grid. The team also says the precise material phase responsible remains unclear.</p>
+<p data-news-category="Future Frontiers" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>AI Helps Read Molecular Clues.</strong> Google researchers have described <a builder-link-id="-28" href="https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602546619843">a system of AI agents that proposes molecular structures from NMR data</a>, with other agents and chemistry checks challenging the suggestions. The reported evaluation used a small, curated collection of pure compounds, with some problems selected for difficulty. Promising results in that setting do not establish reliability across mixtures, routine laboratory samples or all of chemistry.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="the-score" name="the-score" href=""></a>The Score</p>
+<p data-news-category="The Score" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Australia Loses Renshaw for Boxing Day.</strong> Cricket Australia says <a builder-link-id="-29" href="https://www.channelnewsasia.com/sport/australias-injury-woes-continue-renshaw-ruled-out-boxing-day-test-6735956" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602559202778">Matt Renshaw will miss the Melbourne Test against New Zealand</a> with a hamstring injury, with Jake Weatherald replacing him. Mitchell Starc is also out, while Pat Cummins and Josh Hazlewood are set to return. New Zealand leads the series after winning the second Test, raising the pressure on Australia ahead of Saturday’s match. Renshaw is due to be assessed again before the Sydney Test.</p>
+<p data-news-category="The Score" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Al Nassr Takes the Super Cup.</strong> Cristiano Ronaldo scored a penalty as <a builder-link-id="-30" href="https://www.thenationalnews.com/sport/2026/12/24/cristiano-ronaldo-saudi-super-cup/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602573882845">Al Nassr beat Al Ahli 3-1 in Kuwait</a> to win the Saudi Super Cup. Sadio Mane added the late goal that secured the result after Ivan Toney had equalised from the spot. Rakan Al Ghamdi had opened the scoring for Al Nassr, which avenged its defeat by Al Ahli in last year’s final.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="life-culture" name="life-culture" href=""></a>Life &amp; Culture</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>An Asuka Mirror Leaves a Mystery.</strong> Archaeologists <a builder-link-id="-31" href="https://www.asahi.com/ajw/articles/17157661" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602591708641">announced a nearly intact dragon-decorated bronze mirror</a> from a grave near Japan’s ancient capital of Asuka. Its composition suggests Tang-era China, but the identity of the person buried with it remains unknown. The find was announced on December 22 and detailed in Wednesday’s reporting. The dragon motif and the grave’s structure point to a person of high rank, while researchers are still considering how the mirror reached Japan.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Akihito Marks His Birthday.</strong> Japan’s Emperor Emeritus <a builder-link-id="-32" href="https://www.asahi.com/ajw/articles/17157302" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602601145828">turned 93 on Wednesday</a> and continues his longstanding research into goby classification, according to the Imperial Household Agency account reported by Asahi. He has also continued commemorations of war and disaster victims. The birthday update describes a quieter public role focused on remembrance and scholarship, with doctors monitoring his health.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;"><a id="deep-dive" name="deep-dive" href=""></a>Deep Dive</p>
+<h3 style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Reading Beyond Japan’s Record Budget</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>The Headline Number Needs Context.</strong> Japan’s larger initial budget is a useful example of why the label on a spending plan matters. <a builder-link-id="-33" href="https://www.asahi.com/ajw/articles/17158783" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602611631593">Reuters reports that some expenditure previously handled through supplementary budgets is moving into the initial plan</a>. A larger opening budget therefore does not, by itself, measure the full change in annual public spending. Readers need a like-for-like view of what was spent through all relevant budgets, not just a comparison of the two opening totals.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Tax Revenue Is Doing Some of the Work.</strong> The prime minister says strong receipts will help limit new debt issuance. Yet <a builder-link-id="-34" href="https://www.streetinsider.com/Reuters/Japan+eyes+record+%24938+billion+budget%2C+limits+borrowing+on+strong+tax+revenue/27508657.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602620020202">the report links those receipts partly to inflation and corporate earnings</a>. More tax collected in nominal yen does not automatically mean households feel more prosperous. Economists quoted in the story distinguish near-term reassurance over borrowing from the longer-term question of whether expanding commitments have a durable funding base.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Debt Service Competes With Other Choices.</strong> Higher interest costs feed into what the government must spend servicing its debt. <a builder-link-id="-35" href="https://www.asahi.com/ajw/articles/17158783" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602629457393">The draft also includes defence spending, investment measures and a temporary food-tax cut</a>. Those are proposed allocations and policies, not proof that households have already received relief or that every project has begun. The immediate policy test is how the government balances these commitments when the Cabinet considers the plan.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What To Watch Next.</strong> Friday’s planned Cabinet decision is the next clear milestone. <a builder-link-id="-36" href="https://www.streetinsider.com/Reuters/Japan+eyes+record+%24938+billion+budget%2C+limits+borrowing+on+strong+tax+revenue/27508657.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602648331764">The government says it intends to approve the budget then</a>; the reporting available for this edition does not establish that approval has happened. After that, the useful measures will be the final spending details, the assumptions behind revenue and borrowing, and how proposals move through the parliamentary process. A record-sized plan is the start of that examination, not its conclusion.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:0 40px;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:22px 24px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">What To Watch</p>
+<p style="margin:0 0 8px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Serbia: <a builder-link-id="-37" href="https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602659866101">the proposed Cabinet and its parliamentary vote</a> are still ahead. A mandate to form a government does not install it.</p>
+<p style="margin:0 0 8px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Kyiv: <a builder-link-id="-38" href="https://www.investing.com/news/world-news/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone-5103328" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602671400438">the Christmas Eve ballet premiere</a> is the next cultural milestone; the source report describes preparations, not a performance review.</p>
+<p style="margin:0 0 8px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Melbourne: <a builder-link-id="-39" href="https://www.channelnewsasia.com/sport/australias-injury-woes-continue-renshaw-ruled-out-boxing-day-test-6735956" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602681886199">Australia’s adjusted lineup</a> heads toward the Boxing Day Test against New Zealand on December 26.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="-40" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207748602694469112">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading World Skim. A wider view, with the context behind the headlines.</p>
+<a builder-link-id="-41" href="{$url}" style="display:inline-block;padding:12px 26px;border-radius:3px;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;background:#006B5E;color:#ffffff;" data-link-id="207748602701809145" data-link-type="webview">View this edition online</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="-42" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="207748602711246331">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. The biggest stories explained, quick updates from every corner of the world, and one story in depth. Every fact links back to the original reporting.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="-43" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="207748602719634942">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"><a builder-link-id="-44" href="{$url}" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="207748602729072128" data-link-type="webview">Read on the web</a>  ·  <a builder-link-id="-45" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="207748602738509315">Past editions</a>  ·  <a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="-46" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207748602752140807" data-link-type="unsubscribe">Unsubscribe</a> · <a builder-link-id="-47" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207748602762626569">Privacy policy</a> · <a builder-link-id="-48" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207748602775209483">Terms</a> · <a href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="207748602785695246">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>
