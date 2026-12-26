@@ -45,14 +45,14 @@ class Dec24SourceIntegrity(unittest.TestCase):
   for name in ['index.html','archive.html']:
    text=(ROOT/name).read_text();cfg=read_config(text);p=BeautifulSoup(text,'html.parser')
    expected=[f'editions/2026-12-{d}.html' for d in ['24','23','22']]
-   self.assertEqual([e['url'] for e in cfg['editions'][:3]],expected)
-   self.assertEqual([a['href'] for a in p.select('#edition-grid .card-link')[:3]],expected)
+   self.assertEqual([e['url'] for e in cfg['editions'] if e['url'] in expected],expected)
+   self.assertEqual([a['href'] for a in p.select('#edition-grid .card-link') if a['href'] in expected],expected)
    self.assertEqual(sum(e['url']==expected[0] for e in cfg['editions']),1)
    for a in p.find_all('a'):
-    if a.get_text(strip=True)=='Latest edition':self.assertIn('2026-12-24.html',a['href'])
+    if a.get_text(strip=True)=='Latest edition':self.assertEqual(a['href'].lstrip('/'),cfg['editions'][0]['url'])
     if 'trivia' in a.get_text(strip=True).lower() and a.get('href','').endswith('#tri'):self.assertIn('2026-12-22.html',a['href'])
   p=BeautifulSoup((ROOT/'index.html').read_text(),'html.parser')
-  self.assertEqual([x[0] for x in json.loads(p.select_one('.switcher')['data-items'])],[h.text for h in self.source.find_all('h3')[:3]])
+  self.assertEqual([x[0] for x in json.loads(p.select_one('.switcher')['data-items'])],read_config((ROOT/'index.html').read_text())['editions'][0]['title'])
   previous=BeautifulSoup((ROOT/'editions/2026-12-23.html').read_text(),'html.parser')
   self.assertTrue(previous.select_one('.ed-nav').find('a',href='2026-12-24.html'))
   self.assertTrue(self.page.select_one('.ed-nav').find('a',href='2026-12-23.html'))

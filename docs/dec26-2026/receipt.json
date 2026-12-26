@@ -1,0 +1,31 @@
+{
+  "id": "207916733808248389",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-26",
+  "status": "sent",
+  "started_at": "2026-12-26 14:01:05",
+  "finished_at": "2026-12-26 14:06:36",
+  "subject": "Finland's Missile Probe, Kyiv's Water Crisis and Cuba Tensions",
+  "email_id": "207916733825025607",
+  "num_sent": 2756,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "4741e21f24e494820c0ec12d3382babc1a3de3842fe94908e304799e24ce29c9",
+  "content_digest": "sha256:1fe285b436062aa59f7a388975b3e11185eb24e5992fc28048b742e58168a9da",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1645978276319-1ab054c243bc?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-yellow-flag-flying-on-top-of-a-tall-pole-32c_lBEJ0S4",
+    "author": "Leonhard Niederwimmer",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-26"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed contextual Ukrainian flag file photograph added, not a photograph of the Kyiv strikes",
+    "ESP transport/footer and invalid personalized unsubscribe token omitted; existing site footer/signup preserved",
+    "No Extra Bits, What To Watch, On This Day, trivia or poll in source; inherited What To Watch removed",
+    "Latest trivia utility points to actual December 22 trivia",
+    "Reconciled current main 12802b0; existing signup forms retained byte-for-byte"
+  ]
+}
