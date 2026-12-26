@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Finland's Missile Probe, Kyiv's Water Crisis and Cuba Tensions</title>
+
+<style>
+			@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+
+</style>
+<meta name="robots" content="noindex, nofollow"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: Japan's bigger budget, Hasina's revised return plan and Congo's worsening Ebola outbreak.</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="-1" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="207925979518076530">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<a builder-link-id="-2" href="#story-1" style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">Finland's Missile Probe, Kyiv's Water Crisis and Cuba Tensions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Saturday, December 26, 2026 · 7 min read</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;">Good morning. Today we separate confirmed developments from unanswered questions, from Finland's missile investigation to the impact of renewed attacks in Kyiv.</p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20wider%20view%20of%20the%20news%3A%20https%3A//worldskim.com" style="color:#006B5E;text-decoration:underline;">Share World Skim by email</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">In Today's Edition</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">1.</span>  <a builder-link-id="-3" href="#story-1" style="color:#132D30;text-decoration:none;">Finland Investigates a Likely Russian Missile</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">2.</span>  <a builder-link-id="-4" href="#story-2" style="color:#132D30;text-decoration:none;">Kyiv Loses Water After the Christmas Truce</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">3.</span>  <a builder-link-id="-5" href="#story-3" style="color:#132D30;text-decoration:none;">A U.S. Navy Ship Near Cuba Raises Questions</a></td>
+</tr>
+<tr>
+<td style="padding:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;">Plus: <a builder-link-id="-6" href="#world-view" style="color:#006B5E;font-weight:700;text-decoration:none;">World View</a> · <a builder-link-id="-7" href="#need-to-know" style="color:#006B5E;font-weight:700;text-decoration:none;">Need to Know</a> · <a builder-link-id="-8" href="#money-markets" style="color:#006B5E;font-weight:700;text-decoration:none;">Money &amp; Markets</a> · <a builder-link-id="-9" href="#future-frontiers" style="color:#006B5E;font-weight:700;text-decoration:none;">Future Frontiers</a> · <a builder-link-id="-10" href="#the-score" style="color:#006B5E;font-weight:700;text-decoration:none;">The Score</a> · <a builder-link-id="-11" href="#life-culture" style="color:#006B5E;font-weight:700;text-decoration:none;">Life &amp; Culture</a> · <a builder-link-id="-12" href="#deep-dive" style="color:#006B5E;font-weight:700;text-decoration:none;">Deep Dive</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">The Big Read</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<h3 id="story-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Finland Investigates a Likely Russian Missile</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Finland's president said on December 25 that the object intercepted over the country on December 23 was <a builder-link-id="-13" href="https://www.reuters.com/3fec1b0a85a0/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979561068155">highly likely a Russian Kh-101 cruise missile</a>. Alexander Stubb said it carried explosives. He also said there were no grounds to conclude that the incident was deliberately directed against Finland.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The distinction matters: an investigation is still underway, not a confirmed finding of an intentional attack. Finnish broadcaster Yle described <a builder-link-id="-14" href="https://yle.fi/a/74-20264001" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979572602493">the president’s assessment and the interception timeline</a>. Separately, Finland is investigating a suspected Russian military aircraft incursion on December 25. That report concerns a different incident, not another missile shootdown.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Kyiv Loses Water After the Christmas Truce</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Russian missiles struck Kyiv soon after the 48-hour Christmas ceasefire expired on Friday night. Ukrainian emergency services reported <a builder-link-id="-15" href="https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979582039681">one person killed and 13 others hospitalized</a>. Mayor Vitali Klitschko said the attack cut water supplies on the Dnieper River's left bank and in parts of the right bank.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Russia said it had hit a heat and power plant supplying the Ukrainian military, a claim distinct from the reported civilian impact. France 24's <a builder-link-id="-16" href="https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979592525444">updated account of the strikes</a> also described the water disruption. The first holiday pause has ended; its expiration does not establish whether later planned ceasefires will hold.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">A U.S. Navy Ship Near Cuba Raises Questions</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The USS Hershel “Woody” Williams was filmed near Cuba on December 24, according to <a builder-link-id="-17" href="https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979603011206">reporting on the expeditionary sea base’s movements</a>. U.S. Southern Command said it was conducting maritime and amphibious training around the Caribbean, including near Guantanamo Bay. The ship's presence alone does not establish that an attack is imminent.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">ABC News said two U.S. officials confirmed recent Pentagon discussions about possible operations targeting Cuba. Al Jazeera also described <a builder-link-id="-18" href="https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979614545544">the ship sighting and regional military exercises</a>, drawing on Reuters-verified footage. Those reports document a tense backdrop, but planning, training and an order to conduct military action remain different things.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">The Briefing</p>
+<p style="margin:4px 0 0;font:14px Arial,Helvetica,sans-serif;color:#52675D;">The rest of the world, one line at a time.</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="world-view" name="world-view" href=""></a>World View</p>
+<p data-news-category="World View" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Japan's defense plan:</strong> The cabinet approved <a builder-link-id="-19" href="https://www.stripes.com/theaters/asia_pacific/2026-12-25/japan-defense-spending-record-us-forces-japan-23857284.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979628177037">a ¥13.4 trillion defense budget for fiscal 2027</a>, nearly 50% above this year's plan. Parliamentary approval is still required.</p>
+<p data-news-category="World View" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Indonesia pushes back:</strong> The defense ministry <a builder-link-id="-20" href="https://theprint.in/world/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey/3136828/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979638662799">denied plans to acquire Russian-made S-400 systems from Turkey</a>. Its statement disputes earlier reporting of an imminent transfer; the transfer should not be treated as established.</p>
+<p data-news-category="World View" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>South Korea's submarine project:</strong> President Lee Jae Myung said <a builder-link-id="-21" href="https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979648099986">budget and detailed design work were advancing</a>. Talks with Washington over nuclear fuel continue. This is a nuclear-powered submarine project, not an announcement of nuclear weapons.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="need-to-know" name="need-to-know" href=""></a>Need to Know</p>
+<p data-news-category="Need to Know" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Hasina's revised timetable:</strong> Her party now says <a builder-link-id="-22" href="https://www.gmanetwork.com/news/topstories/world/1013743/ousted-bangladeshi-pm-sheikh-hasina-plans-to-return-on-monday-despite-risks/story/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979660682904">she plans to return to Bangladesh on Monday, December 28</a>, through the Benapole crossing. An earlier Saturday plan has changed; no return has been confirmed.</p>
+<p data-news-category="Need to Know" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Chad's deadly attack:</strong> An army spokesperson said <a builder-link-id="-23" href="https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979672217259">56 soldiers were killed and 145 wounded</a> in a Thursday attack in the Lake Chad region. Those casualty figures are the military's account.</p>
+<p data-news-category="Need to Know" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Ecuador's rain emergency:</strong> Infrastructure Minister Roberto Luque said <a builder-link-id="-24" href="https://theprint.in/world/ecuador-landslides-triggered-by-heavy-rains-kill-17/3136737/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979683751598">landslides killed at least 17 people</a> in Esmeraldas province. Authorities were clearing roads and opening shelters after heavy rain and flooding.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="money-markets" name="money-markets" href=""></a>Money &amp; Markets</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Japan's wider spending plan:</strong> The <a builder-link-id="-25" href="https://www.manilatimes.net/2026/12/26/business/foreign-business/japans-record-budget-rides-tax-windfall/2497633" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979695285940">¥151.7 trillion fiscal 2027 budget</a> is the overall government budget, not the defense allocation. New bond issuance is planned at ¥39.5 trillion, supported by projected tax receipts.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Tokyo prices rise:</strong> December core consumer inflation <a builder-link-id="-26" href="https://theedgemalaysia.com/node/831028" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979704723126">accelerated to 3.1% from a year earlier</a>. This measure excludes fresh food but includes fuel. It adds to the Bank of Japan's policy considerations, not a promise of another hike.</p>
+<p data-news-category="Money &amp; Markets" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Diamonds under pressure:</strong> Reuters examined how <a builder-link-id="-27" href="https://www.devdiscourse.com/article/international/4025932-chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979715208890">China’s lab-grown output and weaker natural-stone demand</a> are squeezing the global trade. Cheaper synthetic stones are changing the economics of a business long built around scarcity.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="future-frontiers" name="future-frontiers" href=""></a>Future Frontiers</p>
+<p data-news-category="Future Frontiers" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Space station repairs:</strong> A stuck clamp <a builder-link-id="-28" href="https://theprint.in/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system/3136051/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979729888958">held up replacement of an ISS cooling pump</a> during a December 24 spacewalk. NASA said the seven-person crew remained safe and further spacewalks were planned.</p>
+<p data-news-category="Future Frontiers" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>AI chip restrictions:</strong> China threatened countermeasures after Trump said <a builder-link-id="-29" href="https://www.jpost.com/business-and-innovation/article-919360" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979739326156">he intended to sign a tighter chip-export bill</a>. An intention to sign is not evidence that the bill has already become law.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="the-score" name="the-score" href=""></a>The Score</p>
+<p data-news-category="The Score" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Wembanyama leads San Antonio:</strong> The French star scored <a builder-link-id="-30" href="https://apnews.com/article/spurs-knicks-score-christmas-nba-finals-rematch-0d37d01d6ace6d432e412ffd579d4ce0" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979755054800">41 points with 13 rebounds in a 93-91 win over New York</a> on Christmas Day, in the teams' first meeting since the NBA Finals.</p>
+<p data-news-category="The Score" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>LeBron's Los Angeles return:</strong> James had <a builder-link-id="-31" href="https://apnews.com/article/lakers-76ers-score-lebron-21b5033c34b21c0cd7becf3d64a2c93a" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979767637718">24 points and 12 rebounds as Philadelphia beat the Lakers 126-104</a>. The game also included possessions in which he and Bronny guarded each other.</p>
+<p data-news-category="The Score" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>DiVincenzo returns:</strong> The Minnesota guard <a builder-link-id="-32" href="https://apnews.com/article/timberwolves-christmas-day-divincenzo-return-0af09646a94dd3058fc3609e28b3a211" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979780220635">returned eight months after tearing his Achilles tendon</a>, coming off the bench against Oklahoma City after being cleared to play on Christmas Day.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a id="life-culture" name="life-culture" href=""></a>Life &amp; Culture</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>North Korea's resort showcase:</strong> State media publicized <a builder-link-id="-33" href="https://japannews.yomiuri.co.jp/news-services/reuters/20261226-365997/" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979794900703">Kim Jong Un’s attendance at a Samjiyon ski resort opening</a>. The December 26 report describes a December 24 ceremony, not a new Saturday opening.</p>
+<p data-news-category="Life &amp; Culture" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Christmas appeals for peace:</strong> Pope Leo XIV and worshippers in Bethlehem <a builder-link-id="-34" href="https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979806435043">marked Christmas with calls for peace</a>. The report describes celebrations and the pressures facing Christian communities amid regional conflict.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;"><a id="deep-dive" name="deep-dive" href=""></a>Deep Dive</p>
+<h3 style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Congo's Ebola Toll Passes 7,000</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What happened:</strong> Congo's Health Ministry reported 7,021 deaths and 13,946 confirmed Ebola cases in figures published Saturday, according to <a builder-link-id="-35" href="https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979821115151">the latest account of the outbreak</a>. Another 3,921 people had recovered. These are reported outbreak totals, not the number of people newly infected or killed on December 26. The distinction is essential when reading a rapidly changing emergency.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Why it matters:</strong> DW's <a builder-link-id="-36" href="https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7000/a-80297642" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979833698068">report on the updated government figures</a> says the outbreak spans eight provinces. It also describes serious gaps in access to care, with many deaths occurring outside treatment centers. The reported death-to-case ratio is not a forecast of an individual patient's survival, and recorded case totals may miss infections that surveillance has not detected.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What responders face:</strong> AP reports that violence has hindered containment in eastern Congo and that more than 130 attacks on health facilities have been reported since May. That makes an epidemic harder to track and treat. The <a builder-link-id="-37" href="https://afro.who.int/health-topics/ebola-disease/outbreak-drc-26" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979844183830">WHO outbreak guidance</a> emphasizes early detection, supportive care, infection prevention, contact tracing and community engagement as central parts of the response.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What comes next:</strong> The same WHO guidance identifies this as Bundibugyo virus disease, for which no licensed vaccine or specific treatment exists. That is not a claim that care cannot help. Supportive treatment and public-health measures remain crucial. Watch for updated health-ministry totals and evidence that response teams can reach affected communities, rather than assuming experimental vaccines have already been approved.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="-38" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="207925979871446813">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading World Skim. Share this briefing with someone who wants a wider view of the news.</p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="-39" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="207925979884029727">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. The biggest stories explained, quick updates from around the world and one story in depth. Follow the inline links to the original reporting.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="-40" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="207925979895564064">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"><a builder-link-id="-41" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="207925979907098401">Past editions</a> · <a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20wider%20view%20of%20the%20news%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="-42" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207925979925972772" data-link-type="unsubscribe">Unsubscribe</a> · <a builder-link-id="-43" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207925979939604266">Privacy policy</a> · <a builder-link-id="-44" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="207925979954284333">Terms</a> · <a href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="207925979967915824">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>
