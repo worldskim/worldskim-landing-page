@@ -1,0 +1,31 @@
+{
+  "id": "208013156198384653",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-27",
+  "status": "sent",
+  "started_at": "2026-12-27 15:01:06",
+  "finished_at": "2026-12-27 15:05:57",
+  "subject": "Kyiv's Cold Homes, Serbia's Vote and Finland's Inquiry",
+  "email_id": "208013156215161876",
+  "num_sent": 3019,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "098326f48607d7e2305ce5a973ce30297309738e1f9fb25f25e5f2565097d118",
+  "content_digest": "sha256:bf258fbcb47c994a3b79cdc8cfa39391ec12f354cd688a64cc652744009e7f77",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1645978276319-1ab054c243bc?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-yellow-flag-flying-on-top-of-a-tall-pole-32c_lBEJ0S4",
+    "author": "Leonhard Niederwimmer",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-27"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed contextual Ukrainian flag file photograph added, not a photograph of the Kyiv strikes",
+    "ESP transport/footer and invalid personalized unsubscribe token omitted; existing site footer/signup preserved",
+    "Reader Question retained with no-voting disclosure; no Extra Bits, What To Watch, On This Day, trivia or voting poll in source",
+    "Latest trivia utility points to actual December 22 trivia",
+    "Reconciled current main efcea84; existing signup forms retained byte-for-byte"
+  ]
+}
