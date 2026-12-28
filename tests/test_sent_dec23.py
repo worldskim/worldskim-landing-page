@@ -49,7 +49,7 @@ class Dec23SourceIntegrity(unittest.TestCase):
    self.assertEqual(sum(e['url']==expected[0] for e in cfg['editions']),1)
    for a in p.find_all('a'):
     if a.get_text(strip=True)=='Latest edition':self.assertIn('editions/2026-12-',a['href'])
-    if 'trivia' in a.get_text(strip=True).lower() and a.get('href','').endswith('#tri'):self.assertIn('2026-12-22.html',a['href'])
+    if 'trivia' in a.get_text(strip=True).lower() and a.get('href','').endswith('#tri'):self.assertIsNotNone(BeautifulSoup((ROOT/a['href'].split('#')[0].lstrip('/')).read_text(),'html.parser').select_one('#tri'))
   p=BeautifulSoup((ROOT/'index.html').read_text(),'html.parser')
   self.assertEqual(len(json.loads(p.select_one('.switcher')['data-items'])),3)
   previous=BeautifulSoup((ROOT/'editions/2026-12-22.html').read_text(),'html.parser')

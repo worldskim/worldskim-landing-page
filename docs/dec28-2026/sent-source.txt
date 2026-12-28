@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Lebanon Strikes Escalate, Hasina Is Turned Back and Oil Weighs Hormuz Risks</title>
+
+<style>
+			@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+
+</style>
+<meta name="robots" content="noindex, nofollow"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: Serbia's student-backed president, Singapore's Nvidia server case, and the space station repair still awaiting a final spacewalk.</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="1016" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="208110993473013432">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<a builder-link-id="1017" href="{$url}" style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;" data-link-id="208110993482450617" data-link-type="webview">Lebanon Strikes Escalate, Hasina Is Turned Back and Oil Weighs Hormuz Risks</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Monday, December 28, 2026 · 14 min read</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;"></p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a builder-link-id="1018" href="mailto:?subject=World%20Skim&amp;body={$url}" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Email">Email</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">In Today's Edition</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">1.</span>  <a builder-link-id="1025" href="#story-1" style="color:#132D30;text-decoration:none;">Bekaa Strikes Put Lebanon's Ceasefire Under New Pressure</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">2.</span>  <a builder-link-id="1026" href="#story-2" style="color:#132D30;text-decoration:none;">Hasina's Blocked Homecoming Deepens Bangladesh's Political Standoff</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><span style="color:#006B5E;font:700 13px Arial,Helvetica,sans-serif;">3.</span>  <a builder-link-id="1027" href="#story-3" style="color:#132D30;text-decoration:none;">Hormuz Disruptions Remain Oil's Bigger Risk After the Cuba Shock</a></td>
+</tr>
+<tr>
+<td style="padding:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;">Plus: World View · Need to Know · Money &amp; Markets · Future Frontiers · The Score · Life &amp; Culture · <a builder-link-id="1034" href="#deep-dive" style="color:#006B5E;font-weight:700;text-decoration:none;">Deep Dive</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">The Big Read</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<h3 id="story-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Bekaa Strikes Put Lebanon's Ceasefire Under New Pressure</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Lebanon's eastern Bekaa Valley became the focus of a new Israeli air campaign on Sunday, a day after the killing of Hezbollah's military commander. The <a builder-link-id="-1" href="https://www.reuters.com/3fec1b0a85a0/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993501324988">wave of strikes around Nabi Chit</a> raised the stakes for a June ceasefire that has not stopped Israeli attacks or resolved the confrontation over Hezbollah's weapons. Lebanese President Joseph Aoun condemned the weekend's operations as a dangerous escalation.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Israel said it struck a weapons storage facility and components of a military site previously used for missile production. Lebanon's army rejected that description for buildings hit in Nabi Chit, saying they were civilian homes belonging to a serving soldier and his retired military brother. Those competing accounts remain important: a military claim about a target is not independent confirmation of what a building contained.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Before two strikes on the village, Israel issued an <a builder-link-id="-2" href="https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993508665023">evacuation warning directing residents</a> of a building and nearby homes to move at least 300 metres away. Reuters described it as Israel's first such warning in Lebanon since early September. Security officials and witnesses also reported 21 strikes on the nearby Shaara Heights involving eight fighter jets.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The human consequences extended to emergency responders. Lebanon's civil defence said two of its personnel were wounded while heading to rescue a woman near an earlier strike in Nabi Chit. Saturday's separate attack south of Beirut killed Mohammed Ali Sharf, known as Abu Issa, whom Hezbollah said oversaw operational planning and rebuilding its capabilities.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The pressure is also domestic. Aoun's government is seeking Hezbollah's disarmament while the group protests restrictions on its military activities. At Abu Issa's funeral, Hezbollah official Sheikh Ali Daamoush kept all options open; Israeli Prime Minister Gadi Eisenkot signalled further action. The immediate test is whether either side limits the next response, and whether Lebanon's government can defend its authority without being pulled deeper into the confrontation.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Hasina's Blocked Homecoming Deepens Bangladesh's Political Standoff</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Sheikh Hasina's attempt to end her exile stopped at the India-Bangladesh border on Monday. Bangladesh's former prime minister was <a builder-link-id="-3" href="https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993517053633">denied entry after travelling towards the Benapole crossing</a>, according to the Guardian, as renewed political violence sharpened tensions over her proposed return. Television images showed her inside the immigration centre on the Indian side, rather than back on Bangladeshi soil.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The 79-year-old fled to India in August 2024 after a student-led uprising toppled her government. She now faces a death sentence but told reporters she wanted to return regardless of the punishment awaiting her. Her appearance at the border was her first in public since 2024, making the journey a political event even without a completed crossing.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Hasina demanded that authorities lift the ban on her Awami League's political activities, release prisoners and withdraw cases she described as false. These are her demands and characterisations, not evidence that the legal cases have been dismissed or that her party can resume operating. She also criticised Dhaka's repeated extradition requests to Delhi, saying the decision to return was her own.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The attempted homecoming followed weeks of confrontation between her aides and Prime Minister Tarique Rahman's government. Security preparations included searches of freight trains, drone patrols and special police teams on standby at Dhaka airport. Supporters travelled in a convoy from Kolkata towards the border while clashes and road blockades added to the instability. Casualty reports were still evolving.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Rahman convened talks on Monday with parties that supported the uprising, including Jamaat-e-Islami and the student-led National Citizen party. India advised its students in Bangladesh to remain on campus and keep travel documents current. For the region, the unanswered questions extend beyond whether Hasina crosses: her legal treatment, her party's political future and India's role in a confrontation that has already strained relations all remain unresolved.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<h3 id="story-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Hormuz Disruptions Remain Oil's Bigger Risk After the Cuba Shock</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Oil's first reaction to Monday's US strikes on Cuba was a jump; its next was a retreat. Brent and US crude briefly <a builder-link-id="-4" href="https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993525442245">rose about $1 above their previous closes before surrendering the gains</a>, Reuters reported. The reversal highlighted a distinction between a dramatic geopolitical headline and a direct disruption to the supplies that keep the global economy running.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">At 1109 GMT, or 6:09 a.m. EST, Brent futures were down 17 cents at $90.63 a barrel. US West Texas Intermediate was up 4 cents at $80.97. These are Monday morning trading snapshots, not closing prices or a prediction of where fuel costs will settle. The market was assessing both the Cuba operation and the much larger supply risks in the Middle East.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Cuba is a net oil importer, limiting the direct supply consequences of an attack there, analysts told Reuters. Saxo Bank's Ole Hansen also pointed to the US statement that further attacks were not planned. That assessment can change if the confrontation widens; it does not mean investors have stopped pricing political uncertainty.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Around the Strait of Hormuz, there was more immediate evidence of danger to shipping. The United Kingdom Maritime Trade Operations reported that an unidentified projectile struck a tanker 18 nautical miles northeast of Oman's Khasab on Sunday. Iran's military separately said four tankers caught fire after hitting mines near the strait on Saturday. The latter account is an Iranian military claim.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Diplomacy offered no quick resolution. Iran said Monday it would not negotiate without sanctions relief and an end to the US naval blockade, conditions excluded from Washington's offer of direct talks. Before the conflict, roughly a fifth of global oil demand passed through Hormuz. The useful signal now is whether tanker security and negotiating positions actually improve, rather than whether one morning's price spike fades.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">The Briefing</p>
+<p style="margin:4px 0 0;font:14px Arial,Helvetica,sans-serif;color:#52675D;">More developments, with context.</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="world-view" id="world-view" href=""></a>World View</p>
+<p data-news-category="1" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Sudan Recalls Its Envoy: Sudan <a builder-link-id="-5" href="https://www.aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993536976584">recalled its ambassador to Ethiopia for consultations</a> on Sunday, turning a border confrontation into a fresh diplomatic dispute. Foreign Minister Mohieldin Salem announced the move after Sudan's security council labelled Ethiopia an aggressor state. Defence Minister Hassan Daoud Kabroun accused Ethiopian aircraft of joining attacks and alleged support for the Rapid Support Forces. Anadolu reports that Sudan is also questioning Addis Ababa's role as African Union headquarters. Those military accusations remain Sudanese officials' claims, not independently verified findings.</p>
+<p data-news-category="1" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Serbia's Political Handover Advances: Serbia's student-backed movement added the presidency to its October parliamentary victory as <a builder-link-id="-6" href="https://apnews.com/article/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993544316623">Monday's near-complete early count</a> confirmed Radomir Saicic's win. A <a builder-link-id="-7" href="https://www.srbija.gov.rs/vest/en/292587/rik-releases-voting-results-from-8195-polling-stations-processed.php" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993551656657">government update covering 8,195 of 8,307 polling stations</a> put him at 84.75%, against Ivica Dacic's 8.51%. Aleksandar Vucic's party boycotted Sunday's election; AP reported turnout around 33%. The presidency commands the army and influences foreign policy, but executive power belongs to the prime minister. That division matters as the movement shifts from protest to governing.</p>
+<p data-news-category="1" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Cuba Disputes Washington's Drone Claims: US forces <a builder-link-id="-8" href="https://www.cbsnews.com/news/cuba-us-military-strikes/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993561093844">struck four warehouse units in Havana</a> early Monday, American officials told CBS News, in an operation Washington said targeted offensive drones. President Miguel Diaz-Canel denied Cuba had acquired or developed weapons to attack US territory and reported one injury. Two US officials said no further strikes were planned and described contacts explaining the operation to Cuba. The rival accounts leave the alleged threat contested, while the attack adds military pressure to sanctions and fuel interceptions already weighing on the island.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="need-to-know" id="need-to-know" href=""></a>Need to Know</p>
+<p data-news-category="2" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Malaysia's Palace Sets Its Position: Malaysia's national palace said Monday that <a builder-link-id="-9" href="https://bernama.com/en/news.php?id=2652591" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993571579607">the federal government would remain in place</a> until the prime minister advises the king to dissolve parliament before its term expires. Sultan Ibrahim also approved ministers returning to their duties and accepted Anwar Ibrahim's advice for a minor cabinet reshuffle, Bernama reported. The king said future audiences would concern national administration, not party-political lobbying. The statement clarifies the palace's position on continuity; it does not announce a dissolution or set a polling date.</p>
+<p data-news-category="2" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">US Storms Threaten Holiday Connections: <a builder-link-id="-10" href="https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993578919641">A coastal storm threatens travel</a> through the US Northeast into Tuesday, with heavy rain and winds along the Washington-to-Boston corridor and snow farther inland. CBS reports forecasts of 2 to 4 inches of rain in parts of the region, on ground still saturated after Christmas Eve. New Jersey declared a statewide emergency beginning Monday. Separate Pacific storms are also affecting western routes. For international travellers connecting through US hubs, local flooding, mountain snow and airline disruption pose different risks requiring itinerary-specific checks.</p>
+<p data-news-category="2" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Washington's AI Rules Remain Unsettled: Incoming Democratic congressional leaders are promising federal AI safety legislation, but <a builder-link-id="-11" href="https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993587308252">the competing approaches</a> are not yet a single agreed plan. The Los Angeles Times reports that Lori Trahan's updated Frontier Act would embed independent evaluators in advanced AI labs and create an office able to suspend imminent threats. Sara Jacobs's discussion draft instead proposes a federal centre setting minimum standards. Oversight, incident reporting and who enforces the rules remain central disputes. These are proposals for the next Congress, not enacted requirements.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="money-markets" id="money-markets" href=""></a>Money &amp; Markets</p>
+<p data-news-category="3" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Japan's Output Increase Undershoots: Japan's factory output <a builder-link-id="-12" href="https://www.channelnewsasia.com/business/japan-november-factory-output-edges-up-02-month-month-6738776" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993598842591">rose just 0.2% in November</a> from October, missing the 1.2% increase economists had expected, government figures released Monday showed. Reuters, carried by CNA, reports that surveyed manufacturers anticipate a 2.4% rise in December and a 13.6% jump in January. Those latter numbers are production expectations, not completed output. The combination leaves a modest actual improvement alongside much stronger forecasts, making upcoming releases the test of whether manufacturers can deliver the rebound they currently envisage.</p>
+<p data-news-category="3" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">China's Industrial Recovery Splits: China's <a builder-link-id="-13" href="https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993609328356">industrial profits grew 4.9% in November</a> from a year earlier, slowing from October's 20.1% increase, according to Sunday's official figures reported by Reuters. Beneath the headline, electronics manufacturers' profits more than doubled across January-November, while furniture profits dropped 41.7% and automakers' fell 28.5%. Total profits for the first eleven months rose 14.8% to 7.45 trillion yuan. The contrast shows why strength in AI-related manufacturing should not be read as evidence that every part of China's factory economy is recovering together.</p>
+<p data-news-category="3" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Chip Bill Moves Without Trump's Signature: Donald Trump said Sunday he would <a builder-link-id="-14" href="https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993617716967">let the Export Controls Modernization Act become law without signing it</a>, reversing his earlier promise to sign. ABC reports that the measure would bar export licences for restricted chips, including Nvidia Blackwell products, to Chinese companies. Other covered chips, including H200 products, could receive approval with 15 days' notice to Congress. The bill also addresses cloud access and tracking overseas chips. His refusal to sign is therefore not a veto blocking the legislation.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="future-frontiers" id="future-frontiers" href=""></a>Future Frontiers</p>
+<p data-news-category="4" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Station Pump Is In, Repair Continues: Astronauts Anil Menon and Joshua Kutryk <a builder-link-id="-15" href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993628202730">installed a replacement cooling pump</a> outside the International Space Station on Sunday after freeing a stuck ammonia connection. Spaceflight Now reports that engineers developed the workaround over Christmas following an unsuccessful first spacewalk. Another outing is planned Tuesday to reconnect lines and restore normal circulation. One cooling loop can keep the station operating, but cannot support every onboard system. The replacement is a major step, not confirmation that the entire cooling repair is finished.</p>
+<p data-news-category="4" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Xpeng's Chip Push Reaches Logistics: Xpeng's chip business Xenith has <a builder-link-id="-16" href="https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993637639916">agreed to work with Senior Intelligent Driving and Joynext</a> on controllers and autonomous heavy-duty systems using its Turing AI chip. Monday's announcement, reported by CnEVPost, extends the carmaker's computing ambitions towards industrial customers. Senior specialises in unmanned logistics settings such as ports and rail hubs; Joynext supplies automotive technology. The partners have signed a cooperation framework to develop the systems. That is an expansion plan, not proof that a finished autonomous logistics network is already operating.</p>
+<p data-news-category="4" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Doosan Plans a Self-Checking Robot Demo: Doosan Robotics said Monday it would <a builder-link-id="-17" href="https://en.sedaily.com/business/2026/12/28/doosan-robotics-unveils-nvidia-powered-agentic-sanding-at" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993646028526">demonstrate AI-controlled sanding at CES</a> in January, using a robot that identifies a target, simulates working conditions and checks the result. Seoul Economic Daily reports that the system uses Nvidia computing to process decisions on site rather than through a cloud connection. The planned demonstration involves sanding a marked area on a car door. The company's wider ambition is to reduce manual setup when workpieces change, but demonstration plans are not evidence of industry-wide deployment.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="the-score" id="the-score" href=""></a>The Score</p>
+<p data-news-category="5" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Kansas City Slows San Francisco: Kansas City <a builder-link-id="-18" href="https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993669097202">beat San Francisco 20-9 on Sunday</a>, interrupting the Chiefs' run of three losses in four games. NFL.com's analysis credits a defence that limited the 49ers to a season-low 221 yards and forced Brock Purdy into two interceptions and a fumble. Patrick Mahomes threw two touchdown passes while completing 23 of 35 attempts for 196 yards. From a 6-6 halftime score, Kansas City also improved its running game, gaining 79 rushing yards in the final two quarters.</p>
+<p data-news-category="5" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Creatine Study Needs a Careful Reading: A small trial covered by ScienceAlert on Sunday found <a builder-link-id="-19" href="https://www.sciencealert.com/popular-supplement-can-increase-strength-even-without-exercise-study-finds" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993679582965">strength improvements among some middle-aged adults taking creatine</a>, including participants who did not join an exercise programme. The study randomised 64 sedentary adults aged 45 to 65 to creatine or placebo for twelve weeks, but participants chose whether to enter the exercise-and-diet component. Lean-mass measurements can also reflect water retention. A senior author's ties to the supplement supplier warrant attention. The findings are preliminary evidence, not a reason to replace exercise or individual medical advice.</p>
+<p data-news-category="5" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Muscle Sensor Looks Beyond Movement: A skin-mounted sensor tested on ten healthy adults <a builder-link-id="-20" href="https://newatlas.com/wearables/georgia-tech-eim-wearable-sensor-muscle-fiber/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993687971575">tracked changes in calf muscle fibres</a> using a tiny electrical current, New Atlas reported Sunday. Researchers at Georgia Tech compared the readings with ultrasound, electrical muscle recordings and ankle-force measurements, then followed volunteers walking on a treadmill. The potential is to help prosthetics or exoskeletons respond to what muscles are doing, rather than movement alone. Faster systems that work reliably outside the laboratory are still needed; this is not a finished consumer training product.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;"><a name="life-culture" id="life-culture" href=""></a>Life &amp; Culture</p>
+<p data-news-category="6" data-news-slot="1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Cinema's Christmas Weekend Surges: North American cinemas generated <a builder-link-id="-21" href="https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-fights-newcomers-jumanji-werwulf-box-office-rcna616689" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993698457338">an estimated $275 million over the Christmas weekend</a>, potentially the holiday's strongest showing since 2015, AP reported Sunday via NBC News. Avengers: Doomsday led with an estimated $118 million, ahead of Jumanji: Open World's $56 million opening. Disney also passed $6 billion at the global box office, a separate worldwide measure. The distinction matters: studio totals, individual film receipts and the domestic weekend describe different markets. Final Monday figures were still pending in the report.</p>
+<p data-news-category="6" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">King's Edit Does Not End Protests: Indian cinema chain PVR Inox said Sunday it was <a builder-link-id="-22" href="https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993706845948">showing a revised version</a> of Shah Rukh Khan's King without a contested Durga Puja fight sequence. Variety reports that protests and screening interruptions nevertheless continued in parts of India. The sequence accounted for two minutes and 55 seconds of a broader set of cuts. Khan and director Siddharth Anand said they had not intended to hurt religious sentiments. The dispute demonstrates that changing a film's content does not automatically settle objections around its release.</p>
+<p data-news-category="6" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Cameroon Investigates Fatal Concert Crush: Cameroonian authorities <a builder-link-id="-23" href="https://theprint.in/world/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21/3138301/" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993715234557">detained organisers after a crowd crush</a> at a planned Tiakola concert in Yaounde killed at least 21 people, Reuters reported Monday. The communications ministry described crowds pressing through small stadium entrances and said tensions with security personnel appeared to have contributed. The report did not establish how many people were detained or whether charges had been filed. The rapper's label said 31 people were injured and cancelled the remaining Africa tour dates while seeking answers about the disaster.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;"><a name="deep-dive" id="deep-dive" href=""></a>Deep Dive</p>
+<h3 id="deep-dive" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Singapore's Server Case Tests the AI Supply Chain's Paper Trail</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">What happened: Singapore charged Megaspeed International on Monday with two offences over <a builder-link-id="-24" href="https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993723623167">allegedly conspiring to transfer 576 servers containing Nvidia chips</a>. Prosecutors allege that transfers involving Aperia International and Superphi took place between January and May 2024. The alleged servers represented benefits from criminal conduct, according to the charges reported by CNA.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Why it matters: The proceedings bring Singapore's role in the international AI hardware trade into focus. Megaspeed has faced scrutiny over allegations that chips were diverted to China around US export controls, but that broader controversy should not be confused with a court finding. Monday's charges concern alleged criminal proceeds and transfers; they are not a conviction establishing every diversion allegation.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The wider investigation: Singapore police described the cases as complex and transnational, involving companies and people across several jurisdictions. CNA reported that five individuals and seven companies, including Megaspeed, have been charged in connection with the case. Authorities said investigations were continuing as they reconstructed the chain from server purchases to subsequent acquisitions and transfers.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">What comes next: The court adjourned Megaspeed's case to February 22, 2027, after its lawyer requested time to examine the charges and take instructions. Follow the evidence and the precise offences as proceedings advance. Neither the adjournment nor a company's place in a controversial supply chain decides its legal responsibility.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:0 40px;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:22px 24px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">Daily Trivia</p>
+<p style="margin:0 0 16px;font:700 19px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Before the conflict, roughly what share of global oil demand passed through the Strait of Hormuz?</p>
+<table cellpadding="0" cellspacing="0" style="margin:0 0 8px;" width="100%">
+<tbody>
+<tr>
+<td style="background:#ffffff;border:1px solid #D5E2DC;border-radius:8px;"><span builder-link-id="1084" style="display:block;padding:12px 14px;font:15px/1.4 Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">A One twentieth</span></td>
+</tr>
+</tbody>
+</table>
+<table cellpadding="0" cellspacing="0" style="margin:0 0 8px;" width="100%">
+<tbody>
+<tr>
+<td style="background:#ffffff;border:1px solid #D5E2DC;border-radius:8px;"><span builder-link-id="1085" style="display:block;padding:12px 14px;font:15px/1.4 Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">B One fifth</span></td>
+</tr>
+</tbody>
+</table>
+<table cellpadding="0" cellspacing="0" style="margin:0 0 8px;" width="100%">
+<tbody>
+<tr>
+<td style="background:#ffffff;border:1px solid #D5E2DC;border-radius:8px;"><span builder-link-id="1086" style="display:block;padding:12px 14px;font:15px/1.4 Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">C One half</span></td>
+</tr>
+</tbody>
+</table>
+<table cellpadding="0" cellspacing="0" style="margin:0 0 8px;" width="100%">
+<tbody>
+<tr>
+<td style="background:#ffffff;border:1px solid #D5E2DC;border-radius:8px;"><span builder-link-id="1087" style="display:block;padding:12px 14px;font:15px/1.4 Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;">D Three quarters</span></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:10px 0 0;font:13px/1.5 Arial,Helvetica,sans-serif;color:#52675D;">Answer: B) One fifth. Reuters' <a builder-link-id="-25" href="https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html" style="color:#006B5E;text-decoration:underline;" data-link-id="208110993733060352">report on oil and Hormuz shipping risks</a> puts the pre-conflict share at around 20%.</p>
+<p style="font:15px/1.6 Arial,Helvetica,sans-serif;">Reader Poll: Which global development are you watching most closely this week? Lebanon's ceasefire | Bangladesh's political standoff | Hormuz shipping security</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a builder-link-id="1259" href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="1088" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="208110993746691842">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading. Your next briefing arrives tomorrow morning with the stories shaping the world, explained in a clear daily briefing.</p>
+<a builder-link-id="1089" href="{$url}" style="display:inline-block;padding:12px 26px;border-radius:3px;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;background:#006B5E;color:#ffffff;" data-link-id="208110993757177606" data-link-type="webview">View this edition online</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="1090" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="208110993766614791">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. The biggest stories explained, quick updates from every corner of the world, one story in depth and a little trivia. Every fact links back to the original reporting.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="1091" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="208110993776051976">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"><a builder-link-id="1092" href="{$url}" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208110993783392009" data-link-type="webview">Read on the web</a>  ·  <a builder-link-id="1093" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208110993790732042">Past editions</a>  ·  <a builder-link-id="1260" href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="1094" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208110993804363535" data-link-type="unsubscribe">Unsubscribe</a> · <a builder-link-id="1095" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208110993813800722">Privacy policy</a> · <a builder-link-id="1096" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208110993821140763">Terms</a> · <a builder-link-id="1261" href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="208110993831626528">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>

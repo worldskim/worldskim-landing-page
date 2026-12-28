@@ -1,0 +1,32 @@
+{
+  "id": "208103461774951870",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-28",
+  "status": "sent",
+  "started_at": "2026-12-28 15:01:48",
+  "finished_at": "2026-12-28 15:10:13",
+  "subject": "Lebanon Strikes Escalate, Hasina Is Turned Back and Oil Weighs Hormuz Risks",
+  "email_id": "208103461785437633",
+  "num_sent": 3315,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "8025ea9c8178928256000aa85dcbbeedd8f12ac5700a849c24cf37af1667ef92",
+  "content_digest": "sha256:4a2046d7829731f06a6a3dfe87c47e2541122d72adc962658cd5e85198ec814b",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1518527989017-5baca7a58d3c?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-photography-of-tanker-ship--subrrYxv8A",
+    "author": "Shaah Shahidh",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-28"
+  },
+  "transformations": [
+    "All sent editorial paragraphs and reporting links preserved in native website design",
+    "Image-free sent edition; independently licensed contextual oil tanker file photograph added, not a vessel or incident identified in the Hormuz reports",
+    "ESP transport/footer and invalid personalized unsubscribe/webview controls omitted; existing site footer/signup preserved",
+    "Empty intro paragraph omitted; inherited Reader Question removed because absent from sent source",
+    "Sent trivia question, four options and explicit answer B retained as readable text; sent Reader Poll text retained without inventing voting controls or backend",
+    "Latest trivia utility points to actual December 28 trivia",
+    "Reconciled current main 9ff06d0; existing signup forms retained byte-for-byte"
+  ]
+}
