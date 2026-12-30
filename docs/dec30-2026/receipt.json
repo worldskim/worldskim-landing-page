@@ -26,6 +26,7 @@
     "ESP transport/footer and invalid personalized controls omitted; existing website signup form preserved byte-for-byte",
     "Source trivia question, choices and explicit answer C retained; reader poll text retained without inventing voting controls or backend",
     "Website reading time calculated at 200 words/minute; dated source label retained",
-    "Fresh default branch b510792 reconciled; previous edition changed only for next-edition navigation"
+    "Fresh default branch b510792 reconciled; previous edition changed only for next-edition navigation",
+    "Trivia and Reader Poll share one source table cell; split at the READER POLL label so each paragraph appears once"
   ]
 }

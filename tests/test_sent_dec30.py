@@ -36,9 +36,13 @@ class Dec30SourceIntegrity(unittest.TestCase):
   self.assertEqual(p.title.text,r['subject']);self.assertNotIn('{$',str(p))
  def test_trivia_poll(self):
   s,p=self.source,self.page
-  for label,selector in [('DAILY TRIVIA','#tri'),('READER POLL','#reader-poll')]:
-   block=s.find(string=lambda x:x and x.strip()==label).parent.parent
-   for para in block.find_all('p',recursive=False)[1:]:self.assertIn(norm(para.text),norm(p.select_one(selector).text))
+  label=s.find(string=lambda x:x and x.strip()=='DAILY TRIVIA').parent
+  ps=label.parent.find_all('p',recursive=False)
+  split=next(i for i,x in enumerate(ps) if x.get_text(strip=True)=='READER POLL')
+  self.assertEqual([norm(x.text) for x in p.select('#tri > p')],[norm(x.text) for x in ps[1:split]])
+  self.assertEqual([norm(x.text) for x in p.select('#reader-poll > p')],[norm(x.text) for x in ps[split:]])
+  self.assertEqual(norm(p.main.get_text()).count(norm(ps[1].text)),1)
+  self.assertEqual(norm(p.main.get_text()).count(norm(ps[-2].text)),1)
   self.assertIn('Answer: C',p.select_one('#tri').text)
   self.assertFalse(p.select('#reader-poll form,#reader-poll button,#reader-question,#on-this-day'))
   self.assertTrue(p.select_one('.intro .eyebrow').text.startswith('Wednesday, December 30, 2026'))
