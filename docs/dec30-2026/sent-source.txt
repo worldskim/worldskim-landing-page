@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Global fury at US Cuba strikes. Spain's Feijoo nears power. Storms lash both US coasts.</title>
+
+<style>
+			@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+
+</style>
+<meta content="noindex, nofollow" name="robots"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<!--{$body_top}-->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: China runway in South China Sea, Honda eyes Nissan tie up, and Greece lights lanterns for humanity</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="-1" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="208288435569427688">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<a builder-link-id="-2" href="{$url}" style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;" data-link-id="208288435579913467" data-link-type="webview">Global fury at US Cuba strikes. Spain's Feijoo nears power. Storms lash both US coasts.</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p data-source-index="1" style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Date: Wednesday, December 30, 2026</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;"></p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a href="mailto:?subject=World%20Skim&amp;body={$url}" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Email">Email</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">IN TODAY'S EDITION</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-3" href="#story-1" style="color:#132D30;text-decoration:none;">1. World condemns US strikes on Cuba as UN debates response</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-4" href="#story-2" style="color:#132D30;text-decoration:none;">2. Spain's King Felipe taps Feijoo to form new government</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-5" href="#story-3" style="color:#132D30;text-decoration:none;">3. Storms batter both US coasts to close out 2026</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-6" href="#briefing-1-1" style="color:#132D30;text-decoration:none;">4. China nears completion of military runway in disputed South China Sea</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-7" href="#briefing-3-2" style="color:#132D30;text-decoration:none;">5. Honda approaches Nissan about capital tie up</a></td>
+</tr>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">01 THE BIG READ</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">CONFLICT</p>
+<h3 id="story-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Global Condemnation of US Cuba Strikes Grows as Havana Calls for UN Action</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">International backlash against the US military strikes on Cuba intensified on Tuesday, with countries across Latin America, Europe, Africa, and Asia <a builder-link-id="-30" href="https://dawn.com/news/2054364/entirely-unprovoked-threat-to-peace-world-outraged-by-us-strikes-on-cuban-capital" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435599836440">condemning the attack as a violation of sovereignty</a>. Cuba's ambassador to the UN called on the international body to act, while the Kremlin said it "condemns all of this in the strongest possible terms". China, Iran, South Africa, Brazil, and Mexico all issued sharp rebukes.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The strikes, carried out by F 35 fighter jets early Monday, <a builder-link-id="-31" href="https://www.live5news.com/2026/12/28/heres-what-know-about-us-military-strikes-cuba/?outputType=amp" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435609273633">hit four warehouse units at a naval shipyard in Havana's port</a>. Trump claimed the operation "eliminated" Cuba's drone and missile program, though US officials have provided little public evidence of such a program. Two US officials described the operation as limited, with no further strikes planned. But the attack follows Washington's seizure of Venezuela's president in January and strikes on Iran, making it the third major US military action of the year.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">WORLD</p>
+<h3 id="story-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Spain's King Felipe Begins Government Formation Talks, Feijoo Expected as PM</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Spain's King Felipe VI <a builder-link-id="-32" href="https://scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435619759404">opened a two day round of consultations</a> at Zarzuela Palace on Monday, meeting with leaders of smaller parties before scheduled talks with the main contenders on Tuesday. Conservative People's Party leader Alberto Nunez Feijoo is widely expected to be proposed as prime minister after his party won November's snap election, though it fell short of a majority.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Far right Vox leader Santiago Abascal has confirmed his party will <a builder-link-id="-33" href="https://aa.com.tr/en/europe/spain-opens-new-legislature-as-right-wing-government-talks-continue/4168748" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435628148020">support Feijoo's investiture</a>, though negotiations on whether Vox will join the government continue. Five parties, including Catalan and Basque nationalist groups, declined to meet the King. Feijoo hopes to secure parliamentary approval by the week of January 11 and form a Cabinet around January 15, aiming to represent Spain at the next EU Council meeting.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">ENVIRONMENT</p>
+<h3 id="story-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Powerful Storms Lash Both US Coasts to Close Out 2026</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The United States is being battered on both flanks as 2026 draws to a close. On the East Coast, a ferocious nor'easter <a builder-link-id="-34" href="https://political.org/2026/12/28/powerful-storms-bring-heavy-rain-snow-and-wind-to-east-and-west-us-coasts/" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435636536631">rapidly intensified into a bomb cyclone</a> on Sunday night, bringing heavy rain, damaging winds, coastal flooding, and significant snowfall from the mid Atlantic to the Northeast. More than 400,000 customers lost power, with Virginia and West Virginia hit hardest.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">On the West Coast, <a builder-link-id="-35" href="https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435644925240">multiple atmospheric rivers are forecast to sweep in</a> from December 28 through New Year's Day, targeting southwestern Oregon and Northern California with heavy rain and potential flooding. The storms cap an unusually active December that has included a deadly Christmas week system affecting more than 35 states. High tides have already caused coastal flooding, with a parking lot in San Diego submerged on December 22.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">02 THE BRIEFING</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">WORLD VIEW</p>
+<p data-news-category="1" data-news-slot="1" id="briefing-1-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">China is nearing completion of <a builder-link-id="-36" href="https://www.15minutenews.com/headlines/2026/12/30" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435652265275">a new military runway in the disputed South China Sea</a>, according to satellite imagery analyzed by The Guardian, raising tensions with neighboring countries that claim sovereignty in the region.</p>
+<p data-news-category="1" data-news-slot="2" id="briefing-1-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Paraguay's river system hit record flood levels, forcing evacuations of thousands of residents in low lying areas as water levels surpassed historical benchmarks.</p>
+<p data-news-category="1" data-news-slot="3" id="briefing-1-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Chilean protesters clashed with police over river pollution, as environmental activists demanded government action against industrial contamination of waterways.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">NEED TO KNOW</p>
+<p data-news-category="2" data-news-slot="1" id="briefing-2-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The Vatican highlighted its role in <a builder-link-id="-37" href="https://aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435662751047">facilitating dialogue between Cuba and the US</a>, recalling past diplomatic efforts and ongoing humanitarian initiatives amid renewed tensions between the two countries.</p>
+<p data-news-category="2" data-news-slot="2" id="briefing-2-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Turkey's communications director said Ankara considers peace, unity, and territorial integrity in Syria among its top priorities, alongside eliminating terrorism and successful reconstruction.</p>
+<p data-news-category="2" data-news-slot="3" id="briefing-2-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Iranian authorities seized two foreign vessels carrying 60,000 liters of allegedly smuggled diesel fuel in the Gulf of Oman and arrested 39 suspects, the country's border guard commander announced.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">MARKETS &amp; ECONOMY</p>
+<p data-news-category="3" data-news-slot="1" id="briefing-3-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">SK Hynix announced a $10 billion investment in AI and semiconductors, joining the global race to build out chip manufacturing capacity for artificial intelligence applications.</p>
+<p data-news-category="3" data-news-slot="2" id="briefing-3-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Honda has approached Nissan about a capital tie up, NHK reported, as the two Japanese automakers explore deeper ties amid competitive pressure from Chinese electric vehicle makers.</p>
+<p data-news-category="3" data-news-slot="3" id="briefing-3-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">SoftBank completed its $40 billion investment in OpenAI by transferring the final $22 billion last week, marking one of the largest private technology investments in history.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">FUTURE FRONTIERS</p>
+<p data-news-category="4" data-news-slot="1" id="briefing-4-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">China's humanoid robot industry is showing signs of a bubble, with <a builder-link-id="-38" href="https://www.techmeme.com/261228/p1" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435672188235">nearly 30 companies closing in the past two years</a> despite the sector shipping over 50,000 robots in 2026.</p>
+<p data-news-category="4" data-news-slot="2" id="briefing-4-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Europe is betting on factory know how in the AI robot race against the US and China, investing in manufacturing expertise to compete in the next wave of industrial automation.</p>
+<p data-news-category="4" data-news-slot="3" id="briefing-4-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">China demanded the Netherlands resolve a chip dispute after Dutch authorities took control of Nexperia, a subsidiary of Chinese firm Wingtech, over national security concerns.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">SPORTS &amp; SCIENCE</p>
+<p data-news-category="5" data-news-slot="1" id="briefing-5-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Two people were killed and 25 injured in a boat crash in Brazil, with a Santos FC goalkeeper missing after a collision between vessels carrying football fans.</p>
+<p data-news-category="5" data-news-slot="2" id="briefing-5-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Two astronauts successfully <a builder-link-id="-39" href="https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435681625421">replaced a cooling pump on the International Space Station</a> in a spacewalk that completed a long planned maintenance task.</p>
+<p data-news-category="5" data-news-slot="3" id="briefing-5-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">AI researchers identified two previously unknown subtypes of multiple sclerosis using brain scans and blood markers, opening new possibilities for targeted treatments.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">ARTS &amp; CULTURE</p>
+<p data-news-category="6" data-news-slot="1" id="briefing-6-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Greece <a builder-link-id="-40" href="https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435690014032">lit lanterns in a nationwide appeal to help humanity</a>, with communities across the country participating in a collective gesture of hope as the new year approaches.</p>
+<p data-news-category="6" data-news-slot="2" id="briefing-6-2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The Calabar Carnival transformed streets in southeastern Nigeria into Africa's largest street party, drawing thousands of participants in elaborate costumes.</p>
+<p data-news-category="6" data-news-slot="3" id="briefing-6-3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Year end celebrations are ramping up across the globe, from Tokyo to London to New York, as cities prepare for fireworks and festivities to ring in 2027.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">03 DEEP DIVE</p>
+<h3 id="deep-dive" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Spain's Political Shift: Feijoo's Path to Power After the Sanchez Era</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">What happened: Spain's King Felipe VI began a two day round of consultations on Monday to <a builder-link-id="-41" href="https://scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435700499807">formally propose a candidate for prime minister</a>, following the November snap election that ended Pedro Sanchez's eight and a half years as head of government. Alberto Nunez Feijoo, leader of the center right People's Party, is the clear frontrunner after his party won the most seats.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Why it matters: Spain's shift to the right marks the end of one of Europe's most consequential center left governments. Sanchez resigned as Socialist Party leader the day after the election defeat and will not attend the new parliament's inauguration. His departure leaves a leadership vacuum in both his party and the broader European left.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">What comes next: Feijoo needs the support of far right Vox to reach a majority, and negotiations over whether Vox will enter the government are ongoing. Vox leader Santiago Abascal has <a builder-link-id="-42" href="https://aa.com.tr/en/europe/spain-opens-new-legislature-as-right-wing-government-talks-continue/4168748" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208288435709937016">confirmed support for Feijoo's investiture</a> but has not decided on joining the cabinet. Immigration policy is emerging as a key sticking point.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The bigger picture: The likely PP Vox alliance would put Spain alongside Italy and France in the growing list of European nations governed by or in coalition with the populist right. Feijoo aims to attend the next EU Council meeting as prime minister, potentially shifting Spain's voice on migration, defense, and EU integration.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:0 40px;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:22px 24px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">DAILY TRIVIA</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">How long had Pedro Sanchez served as Spain's prime minister before losing the November 2026 election?</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">A) Four years</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">B) Six years</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">C) Over eight years</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">D) Two years</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Answer: C</p>
+<p style="margin:20px 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">READER POLL</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Should Spain's new government include the far right Vox party in a coalition?</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Yes / No</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="-21" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="208288435721471372">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading. Your next briefing arrives tomorrow morning with the stories shaping the world, explained in a clear daily briefing.</p>
+<a builder-link-id="-22" href="{$url}" style="display:inline-block;padding:12px 26px;border-radius:3px;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;background:#006B5E;color:#ffffff;" data-link-id="208288435730908564" data-link-type="webview">View this edition online</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="-23" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="208288435739297181">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. The biggest stories explained, quick updates from every corner of the world, one story in depth and a little trivia. Every fact links back to the original reporting.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="-24" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="208288435748734371">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"><a builder-link-id="-25" href="{$url}" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208288435756074408" data-link-type="webview">Read on the web</a>  ·  <a builder-link-id="-26" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208288435763414444">Past editions</a>  ·  <a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="-27" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208288435772851632" data-link-type="unsubscribe">Unsubscribe</a> · <a builder-link-id="-28" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208288435782288819">Privacy policy</a> · <a builder-link-id="-29" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208288435790677435">Terms</a> · <a href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="208288435802211774">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>
