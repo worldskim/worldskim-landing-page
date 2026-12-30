@@ -1,0 +1,31 @@
+{
+  "id": "208282240084346837",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-30",
+  "status": "sent",
+  "started_at": "2026-12-30 14:02:06",
+  "finished_at": "2026-12-30 14:12:09",
+  "subject": "Global fury at US Cuba strikes. Spain's Feijoo nears power. Storms lash both US coasts.",
+  "email_id": "208282240096929751",
+  "num_sent": 2415,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "fa0161135977bd23ec7ec833c30bbffdc5b27a1ed6528ef555b3c1ac6cbc846d",
+  "content_digest": "sha256:18b03767c788e9d6f6687a68d199673c56d6b583ad408c210b900008c8b3838d",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1518527989017-5baca7a58d3c?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/aerial-photography-of-tanker-ship--subrrYxv8A",
+    "author": "Shaah Shahidh",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-30"
+  },
+  "transformations": [
+    "All sent editorial paragraphs, labels and reporting links preserved in native website design",
+    "Image-free source; licensed contextual tanker photograph illustrates Gulf of Oman maritime briefing, not a reported vessel or incident",
+    "ESP transport/footer and invalid personalized controls omitted; existing website signup form preserved byte-for-byte",
+    "Source trivia question, choices and explicit answer C retained; reader poll text retained without inventing voting controls or backend",
+    "Website reading time calculated at 200 words/minute; dated source label retained",
+    "Fresh default branch b510792 reconciled; previous edition changed only for next-edition navigation"
+  ]
+}
