@@ -1,0 +1,31 @@
+{
+  "id": "208369816059250630",
+  "account_id": "2881126",
+  "name": "World Skim | 2026-12-31",
+  "status": "sent",
+  "started_at": "2026-12-31 14:01:47",
+  "finished_at": "2026-12-31 14:11:02",
+  "subject": "Russia and Ukraine Enter New Year Ceasefire. Oil Surges on Iran Strike Fears. Mongolia Crowns 11-Year-Old Spiritual Leader",
+  "email_id": "208369816069736393",
+  "num_sent": 2491,
+  "provider": "MailerLite",
+  "connection_id": "UySWvQZuALHbPzNtvCFJez",
+  "html_sha256": "1e4a51934fdcbbcfb55c5d3684ec47b6538f0311e1964690bc111f525c79fa1b",
+  "content_digest": "sha256:d41f1491029515cc50b0cd82326d5afb17682fdfe6966b7369cd81fc853e812c",
+  "cover": {
+    "url": "https://images.unsplash.com/photo-1645978276319-1ab054c243bc?auto=format&fit=crop&w=1600&q=85",
+    "original_url": "https://unsplash.com/photos/a-blue-and-yellow-flag-flying-on-top-of-a-tall-pole-32c_lBEJ0S4",
+    "author": "Leonhard Niederwimmer",
+    "license_verified": true,
+    "license": "Free to use under the Unsplash License",
+    "verified_on": "2026-12-31"
+  },
+  "transformations": [
+    "Exact sent editorial paragraphs, category labels, trivia and reporting links preserved in native website design",
+    "Image-free source; licensed contextual 2022 Ukrainian flag photo, not documentation of ceasefire or exchange",
+    "ESP transport/footer and invalid personalized controls omitted; existing website signup form preserved byte-for-byte",
+    "Source trivia question, choices and explicit answer C retained; no Reader Poll in sent edition, so inherited prior-day poll removed",
+    "Website reading time calculated at 200 words/minute; dated source label retained",
+    "Fresh default branch 48b824c reconciled; previous edition changed only for next-edition navigation"
+  ]
+}
