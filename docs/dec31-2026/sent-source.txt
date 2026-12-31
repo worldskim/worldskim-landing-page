@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--{$head_top}-->
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Russia and Ukraine Enter New Year Ceasefire. Oil Surges on Iran Strike Fears. Mongolia Crowns 11-Year-Old Spiritual Leader</title>
+
+<style type="text/css">
+@media only screen and (max-width:480px) {
+				.container {
+					width: 100%!important
+				}
+				.px {
+					padding-left: 18px!important;
+					padding-right: 18px!important
+				}
+				h3 {
+					font-size: 20px!important
+				}
+			}
+@media only screen and (max-width:680px){table.mlMainContent[role="article"][aria-roledescription="email"]{width:100%!important;min-width:0!important;max-width:100%!important}}
+</style>
+<meta content="noindex, nofollow" name="robots"><!--{$head_bottom}-->
+</head>
+<body class="" style="margin: 0px; padding: 0px; background: rgb(251, 252, 250);">
+<!--{$body_top}-->
+<!--{$body_top}-->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#FBFCFA;">Plus: Kashmir rescue efforts, a Chinese car ban and Europe’s forest rules.</div>
+<table cellpadding="0" cellspacing="0" style="background:#FBFCFA;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table cellpadding="0" cellspacing="0" class="container" style="width:640px;max-width:640px;background:#ffffff;border:1px solid #D5E2DC;border-radius:4px;overflow:hidden;" width="640">
+<tbody>
+<tr>
+<td align="center" class="px" style="padding:30px 40px 22px;border-bottom:1px solid #D5E2DC;"><a builder-link-id="-1" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#132D30;" data-link-id="208379008026412620">World Skim</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:22px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border-top:3px solid #006B5E;border-bottom:1px solid #D5E2DC;" width="100%">
+<tbody>
+<tr>
+<td style="padding:14px 0 16px;">
+<p style="margin:0 0 6px;font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Top Story</p>
+<a builder-link-id="-2" data-link-type="webview" href="{$url}" style="font:600 22px/1.3 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;text-decoration:none;" data-link-id="208379008035849805">Ukraine’s Fragile Truce, Oil’s Iran Jolt and Mongolia’s Young Buddhist Leader</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 40px 0;">
+<p data-source-index="1" style="margin:0;font:700 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">Date: Thursday, December 31, 2026</p>
+<p style="margin:8px 0 0;font:13px/1.6 Arial,Helvetica,sans-serif;color:#52675D;"></p>
+<p style="margin:0;font:13px/1.8 Arial,Helvetica,sans-serif;"><a href="mailto:?subject=World%20Skim&amp;body={$url}" style="color:#006B5E;text-decoration:underline;white-space:normal;" title="Email">Email</a></p>
+<p></p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:16px 20px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#52675D;">IN TODAY'S EDITION</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-3" href="#story-1" style="color:#132D30;text-decoration:none;">1. A New Year Truce Begins, but Ukraine’s War Is Far From Settled</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-4" href="#story-2" style="color:#132D30;text-decoration:none;">2. Oil Jumps as Reports of Possible Iran Strikes Revive Supply Fears</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-5" href="#story-3" style="color:#132D30;text-decoration:none;">3. Mongolia’s Young Buddhist Leader Takes His Seat Under China’s Gaze</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-6" href="#briefing-1-1" style="color:#132D30;text-decoration:none;">4. Rescuers Struggle to Reach an Avalanche-Hit Kashmir Village</a></td>
+</tr>
+<tr>
+<td style="padding:4px 0;font:600 15px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;"><a builder-link-id="-7" href="#briefing-2-1" style="color:#132D30;text-decoration:none;">5. A Signed U.S. Law Closes the Door Further on Chinese Cars</a></td>
+</tr>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:28px 40px 0;">
+<p style="margin:0;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">01 THE BIG READ</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">CONFLICT</p>
+<h3 id="story-1" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">A New Year Truce Begins, but Ukraine’s War Is Far From Settled</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Russia and Ukraine began a 48-hour New Year ceasefire on December 31 while completing another prisoner exchange, a rare humanitarian achievement in a war nearing its fifth anniversary. Officials on both sides said <a builder-link-id="-36" href="https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008061015634">350 soldiers from each country were exchanged in Belarus</a>, matching the previous day’s numbers. That brings this week’s releases to 700 per side, or 1,400 people altogether. The exchanges complete a broader December series that returned more than 3,400 prisoners. The United States and United Arab Emirates helped broker the latest operation, according to Russia’s Defense Ministry.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The ceasefire follows a Christmas pause and is due to be followed by another holiday truce from January 6 to January 8. The U.S. European Command is facilitating a <a builder-link-id="-37" href="https://www.gmanetwork.com/news/topstories/world/1014188/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/story/" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008073598548">monitoring mechanism intended to keep communication open</a>, but the previous pause brought mutual accusations of violations rather than a lasting halt to fighting. Russia launched missiles and drones against Ukraine before the latest truce, damaging energy infrastructure. Ukraine’s deputy energy minister said repair crews were still working on Thursday. A temporary pause therefore does not immediately restore heat, electricity or running water to households already affected by the bombardment.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">U.S. envoys Steve Witkoff and Jared Kushner hope the short truces and prisoner releases can build confidence for negotiations, but there has been <a builder-link-id="-38" href="https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008086181461">no breakthrough on the central terms of a settlement</a>. Kremlin adviser Yuri Ushakov said another round of talks could take place in Abu Dhabi in January; that remains a diplomatic aim, not a confirmed peace agreement. Ukrainian negotiator Davyd Arakhamia also described plans for a further exchange of 500 prisoners on each side around Orthodox Christmas. Those prospective releases would matter enormously to families, while leaving the broader dispute over territory and Ukraine’s future defenses unresolved.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">MARKETS &amp; ECONOMY</p>
+<h3 id="story-2" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Oil Jumps as Reports of Possible Iran Strikes Revive Supply Fears</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">Oil prices rose sharply on December 31 after reports that President Donald Trump was considering a renewed round of major strikes against Iran. In a Thursday morning market update, Brent and U.S. crude were <a builder-link-id="-39" href="https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008097715807">up more than 5%</a>, extending a rally fueled by concerns about Gulf energy supplies. The New York Times, citing U.S. and Israeli officials, reported that Trump had discussed military options with advisers. The crucial qualification is that he had not made a final decision. Neither the scale nor the timing of a possible operation was clear, so the market move reflects fear of escalation rather than confirmation of a new attack.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The immediate vulnerability is the Strait of Hormuz, which carried about one-fifth of global oil supply before the war. Shipping in and around the waterway has continued to face attacks even as oil prices retreated from their earlier peaks. Iran’s military said on Thursday that seven tankers had struck naval mines overnight; that is an <a builder-link-id="-40" href="https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008110298730">Iranian military account of the incidents</a>, not an independently established shipping tally. Energy analysts interviewed about the price surge warned that renewed strikes could provoke retaliation against the arrangements still allowing some crude to move through the strait.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The pressure is not confined to Iran’s coastline. Saudi authorities issued and then lifted a danger alert in Riyadh on Thursday after a Houthi evacuation warning; the Saudi-led coalition said it had intercepted a missile aimed at a commercial tower. Those regional risks are arriving during <a builder-link-id="-41" href="https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008121833069">thin trading between Christmas and New Year</a>, when fewer buyers and sellers can amplify a price swing. Both major crude benchmarks were heading toward their largest annual gains since 2021 in the morning update. That is a year-end trajectory, not a final closing result, and the next meaningful change depends on military decisions and whether shipping routes remain usable.</p>
+</td>
+</tr>
+<tr>
+<td style="border-top:1px solid #D5E2DC;padding:32px 0 28px;">
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">CULTURE</p>
+<h3 id="story-3" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Mongolia’s Young Buddhist Leader Takes His Seat Under China’s Gaze</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">An 11-year-old U.S.-born boy was enthroned on December 29 as Mongolia’s highest Buddhist spiritual leader, in a ceremony at Gandantegchenling Monastery in Ulaanbaatar. Publicly identified as A. Altannar, he is recognized as the <a builder-link-id="-42" href="https://opb.org/article/2026/12/29/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008132318830">10th Jebtsundamba Khutuktu, also called the Bogd Gegeen</a>. Senior monks surrounded him as devotees filled the monastery and the ceremony was broadcast nationwide. The Dalai Lama publicly introduced him in India in 2023. His elevation is significant for a country where Tibetan Buddhism is the dominant religion, but it does not make the child Mongolia’s political ruler.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The ceremony fell on Mongolia’s Independence Day and the 115th anniversary of the eighth Bogd’s enthronement. That predecessor became ruler when Mongolia declared independence from the Qing Empire in 1911, giving the modern religious occasion a powerful historical backdrop. No Mongolian government officials attended. China’s foreign ministry urged Mongolia to oppose what it described as interference by the Dalai Lama’s circle, underscoring the <a builder-link-id="-43" href="https://www.bbc.com/news/articles/cm0rrz0pxwe2o" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008143853167">diplomatic sensitivities surrounding Buddhist succession</a>. Beijing claims authority over the selection of Tibetan Buddhist leaders, while the Dalai Lama and his supporters reject Chinese state control of that spiritual process.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">The concern is not abstract for landlocked Mongolia, whose trade depends heavily on its southern neighbor. China imposed border restrictions after the Dalai Lama’s 2016 visit, and Mongolia has not allowed him to return since, according to the BBC. The new Bogd does not have a formal role in choosing the next Dalai Lama, but Tibet Watch’s Kate Saunders told the Associated Press that a recognized leader outside Beijing’s control could help <a builder-link-id="-44" href="https://opb.org/article/2026/12/29/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008154338939">legitimize a future successor chosen independently</a>. For now, the boy’s stated priorities are religious study and service. His family previously described its initial worries about the responsibilities and safety issues that recognition would bring.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:10px 40px 0;">
+<p style="margin:0;padding-top:10px;font:600 26px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;border-top:1px solid #D5E2DC;">02 THE BRIEFING</p>
+<table cellpadding="0" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">WORLD VIEW</p>
+<p data-news-category="1" data-news-slot="1" id="briefing-1-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Rescuers Struggle to Reach an Avalanche-Hit Kashmir Village.</strong> An avalanche has buried a village in the Gurez Valley of Indian-administered Kashmir, with at least 28 bodies recovered, according to Deputy Chief Minister Surinder Kumar Choudhary’s account to AFP on December 31. The <a builder-link-id="-45" href="https://www.rfi.fr/en/international-news/20261231-avalanche-in-indian-kashmir-kills-28-60-missing" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008166921865">death toll and the number still missing remained unsettled</a> as officials sought a clearer picture. Chief Minister Omar Abdullah separately warned that the eventual toll could be around 60. The village lies near the Line of Control dividing Indian- and Pakistani-controlled Kashmir, in a mountainous region where severe winter weather routinely isolates communities.</p>
+<p data-news-category="1" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The immediate problem is access. Heavy snow, blocked roads and severed communications have left remote settlements isolated, while aircraft depend on breaks in the weather. Local lawmaker Nazir Ahmad Khan said the village may have been hit days before news reached authorities. Abdullah requested specialized machinery and helicopters, and India’s armed forces were assisting local officials. The Indian Express reported <a builder-link-id="-46" href="https://indianexpress.com/article/india/kashmir-gurez-avalanche-update-death-toll-rescue-indian-army-air-force-omar-abdullah-11028194/" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008176359057">rescue helicopters on standby and disaster-response teams being mobilized</a>, with repeated avalanches preventing reliable road connections.</p>
+<p data-news-category="1" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The disaster is also exposing the gap between Kashmir’s winter-tourism image and conditions in its mountain communities. Residents from Gurez protested in Srinagar, saying warnings and evacuation requests had been ignored. Snow and rain have disrupted electricity, phone networks and transport well beyond the buried village. The local meteorological office told AFP that another spell of rain and heavy snow was expected from January 4, adding urgency to efforts to reach stranded people and move families away from exposed slopes. That is a weather forecast, not a report that the next storm has already arrived.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">NEED TO KNOW</p>
+<p data-news-category="2" data-news-slot="1" id="briefing-2-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>A Signed U.S. Law Closes the Door Further on Chinese Cars.</strong> President Donald Trump signed the Connected Vehicle Security Act on December 30, according to a December 31 BBC report citing the White House. The law <a builder-link-id="-47" href="https://www.bbc.com/news/articles/cr622xg3x9z9o" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008187893404">bars Chinese vehicles from the U.S. market until at least 2042</a> and allows the Commerce Department to extend the restrictions indefinitely. It covers importation, manufacturing and sales, as well as related vehicle technology. The law also addresses vehicles linked to Russia, Iran and North Korea, though China’s much larger automotive industry is the central commercial target.</p>
+<p data-news-category="2" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The measure turns a market already largely closed by steep tariffs into a longer-term legal exclusion. Its bipartisan supporters have emphasized both American jobs and the security risks associated with connected vehicles and the data they collect. Chinese heavy-duty trucks and buses face a different timetable, with prohibitions extended to 2032. Congress passed the bill on December 17. The presidential signature now gives those restrictions the force of law, making the outcome more durable than tariffs alone and raising the stakes for future trade negotiations.</p>
+<p data-news-category="2" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Beijing condemned the measure on Thursday. Foreign ministry spokesperson Mao Ning accused Washington of stretching the meaning of national security and politicizing trade, and said China would defend its interests. The dispute comes despite recent public expressions of cooperation between Trump and Chinese President Xi Jinping. For carmakers, the significance goes beyond this year’s sales: a restriction lasting into the 2040s affects where companies can plan factories, technology partnerships and future product launches. Critics warn that it also <a builder-link-id="-48" href="https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008200476328">keeps lower-cost Chinese electric vehicles away from American buyers</a> while U.S. companies reduce their own electric-vehicle offerings.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">MARKETS &amp; ECONOMY</p>
+<p data-news-category="3" data-news-slot="1" id="briefing-3-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>China’s Factories End the Year With Output Ahead of Demand.</strong> China’s official manufacturing purchasing managers’ index rose to 49.5 in December from 49.4 in November, according to National Bureau of Statistics figures released on December 31. The small improvement still left the <a builder-link-id="-49" href="https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008213059264">factory survey below the 50-point dividing line</a> between expansion and contraction. It matched economists’ expectations. The survey asks purchasing managers whether business conditions improved, deteriorated or stayed the same; it is not a direct measure of how many goods factories produced or a percentage change in national output.</p>
+<p data-news-category="3" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The more revealing split was inside the survey. Production expanded, with its subindex reaching a three-month high of 51.2, while new orders remained in contraction. The backlog of orders also fell. Analyst Wen Tao of the China Logistics Information Center said the combination showed expanding production alongside weak demand and continuing difficulties selling goods. Equipment and high-tech manufacturing performed better than more traditional industries, illustrating why a single headline index can conceal <a builder-link-id="-50" href="https://news.rthk.hk/rthk/en/component/k2/1883503-20261231.htm" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008228787911">very different conditions across the industrial economy</a>.</p>
+<p data-news-category="3" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Services and construction, grouped in the non-manufacturing index, reached 50.0 after two months of decline; the combined output measure stood at 50.4. Policymakers have pledged to strengthen domestic demand, employment and the property market rather than rely solely on exports. China has extended its consumer trade-in subsidy program through 2027 and allocated 40 billion yuan from treasury-bond proceeds for an initial tranche, covering goods including new-energy vehicles and cleaning robots. The policy response addresses the same imbalance visible in the factory survey: the capacity to produce is not the same as a dependable supply of customers.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">FUTURE FRONTIERS</p>
+<p data-news-category="4" data-news-slot="1" id="briefing-4-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Europe’s Forest Rules Move From Delayed Promise to Compliance Test.</strong> The European Union’s deforestation rules began applying on December 30 to large and medium-sized companies, after two postponements. Businesses placing covered goods on the EU market must show that they were <a builder-link-id="-51" href="https://www.euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008238225100">not produced on land deforested after December 31, 2020</a> and comply with the laws of the producing country. The rules cover cattle, cocoa, coffee, oil palm, rubber, soy and wood, along with specified products made from them. That connects everyday purchases such as chocolate, furniture and tires to evidence about where their ingredients or raw materials originated.</p>
+<p data-news-category="4" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The practical requirement is traceability, not simply a promise printed on packaging. Operators must collect and assess supply-chain information, including the location of production, and submit the required digital declaration. The European Commission’s implementation guidance says most micro and small enterprises have until June 30, 2027, but <a builder-link-id="-52" href="https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008248710862">smaller businesses already covered by EU timber rules face the earlier deadline</a>. Newly added products under a separate delegated measure have their own later application date. Those distinctions mean the rule should not be described as starting for every company and every covered product at once.</p>
+<p data-news-category="4" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The implementation battle now shifts to cost and enforcement. Producer countries including Indonesia and Brazil have warned that mapping and documentation requirements could exclude small farmers or become trade barriers. The Commission says the aim is equal environmental conditions for goods entering the single market, not discrimination against particular exporters. Environmental benefits are not automatic: companies could clean up entire supply chains, or redirect non-compliant goods to other markets. Consistent checks by national authorities, and practical support for smaller suppliers, will determine how much forest protection the new paperwork actually delivers.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">SPORTS &amp; SCIENCE</p>
+<p data-news-category="5" data-news-slot="1" id="briefing-5-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>A Cosmic Dust Clock Offers a New View of How Galaxies Change.</strong> Astronomers at the University of Science and Technology of China have described a way to put thousands of quasars into an evolutionary sequence using hot dust around their central black holes. A <a builder-link-id="-53" href="https://en.ustc.edu.cn/info/1007/5207.htm" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008262342358">university release dated December 31 explains the research</a>, which was published in The Astrophysical Journal Letters on December 24. Quasars shine as matter falls toward supermassive black holes. Their radiation and outflows can affect the much larger surrounding galaxy, but separating that influence from other causes of declining star formation has been difficult.</p>
+<p data-news-category="5" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The proposed clock uses the amount and distribution of dust that absorbs radiation near the black hole and reradiates it in the infrared. The researchers argue this dust measure changes more gradually than a quasar’s flickering brightness. Using observations from the Sloan Digital Sky Survey, the Dark Energy Spectroscopic Instrument and other sources, they arranged more than 20,000 luminous quasars by stage. Across that sequence, estimated star formation in the host galaxies fell to about one-sixth of its initial level, while dust dimming in star-forming regions also dropped.</p>
+<p data-news-category="5" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The team interprets the changing relationship between dust and star formation as evidence that quasar activity removes or destroys dust in the host galaxy, rather than star formation merely slowing as gas runs out. This is a reconstruction from different objects observed at different stages, not a film of one galaxy evolving in real time. That distinction matters because galactic changes unfold over millions of years. The work offers a new observational approach to testing how black holes and their host galaxies develop together; it does not establish that every galaxy follows an identical path.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:26px 0 6px;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 12px;font:600 21px/1.2 'Space Grotesk',Arial,Helvetica,sans-serif;color:#006B5E;">ARTS &amp; CULTURE</p>
+<p data-news-category="6" data-news-slot="1" id="briefing-6-1" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Sydney’s Early Fireworks Light Up a Rainy New Year’s Eve.</strong> Sydney’s early New Year’s Eve display lit up the harbor at 9 p.m. local time on December 31, with raincoats and ponchos scattered among the crowds. The <a builder-link-id="-54" href="https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008273876704">Calling Country fireworks paid tribute to First Nations history and knowledge</a> ahead of the main midnight show. Around one million people were expected to gather by the signature 12-minute display. At the reporting cutoff, that main event was still ahead, so plans for the midnight spectacle should not be mistaken for a completed celebration.</p>
+<p data-news-category="6" data-news-slot="2" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">The celebrations also require a substantial security operation. Australian Associated Press reported that armed-response officers would be deployed around Sydney, including beyond the central harbor area. Assistant Commissioner Peter McKenna stressed that there was <a builder-link-id="-55" href="https://aapnews.aap.com.au/news/heavily-armed-police-the-new-normal-for-nye-revellers" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008287508217">no specific threat to the celebrations</a>; police described the visible presence as a deterrent and a way to respond quickly if needed. Authorities were also watching for knives, illegal fireworks and alcohol-related trouble, while asking people to look after friends and avoid risky behavior.</p>
+<p data-news-category="6" data-news-slot="3" style="margin:0 0 12px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#132D30;">Melbourne was preparing for as many as 500,000 people in its city center, with an early display at designated sites and another at midnight. Police, emergency crews and security staff were out in force as families settled along the Yarra River. The broader Australian program mixes large destination events with smaller local celebrations: Brisbane and other state and territory capitals also planned separate early and midnight shows. The shared challenge is managing crowds and transport without losing the public, family-friendly character that makes these gatherings more than a television backdrop.</p>
+</td>
+</tr>
+<tr>
+<td style="padding:30px 0;border-top:1px solid #D5E2DC;">
+<p style="margin:0 0 10px;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:0;color:#006B5E;">03 DEEP DIVE</p>
+<p style="margin:0 0 6px;font:700 11px Arial,Helvetica,sans-serif;color:#006B5E;">FOREIGN POLICY</p>
+<h3 id="deep-dive" style="margin:0 0 10px;font:600 23px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Turkey Sends Its S-400s Abroad, but an F-35 Return Is Not Yet a Done Deal</h3>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What Happened:</strong> Turkey’s Defense Ministry said its Russian-made S-400 air-defense systems had left the country after a transfer process that began on December 24. At a December 31 briefing, officials said the recipient would not be named because of security sensitivities. The ministry had announced the departure the previous day and said Defense Minister Yasar Guler notified his U.S. counterpart that Turkey had relinquished ownership. Ankara now wants <a builder-link-id="-56" href="https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008301139729">sanctions relief and the legal steps needed to return to the F-35 program</a>. Those are Turkey’s stated objectives, not confirmation that Washington has approved a sale or restored its membership.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>Why It Matters:</strong> The dispute dates to Turkey’s 2019 purchase of the Russian systems. The United States removed its NATO ally from the F-35 program, where Turkey had been both a prospective buyer and an industrial participant, because it viewed the S-400 as a security risk to American combat aircraft. U.S. sanctions followed in 2020. Congress also barred F-35 sales while Turkey possessed the Russian equipment. Shipping the systems abroad therefore addresses a central obstacle, but <a builder-link-id="-57" href="https://www.turkiyetoday.com/nation/turkiye-confirms-s-400s-shipped-out-keeps-recipient-country-secret-3235613" style="color:#006B5E;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;" data-link-id="208379008311625501">removing that obstacle is distinct from completing the remaining approvals</a>. Turkey says its ambitions include not just buying aircraft but restarting production work for Turkish defense companies.</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What Comes Next:</strong> Ankara is calling for sanctions and procurement processes to move forward in parallel. The ministry also says talks on F-16 purchases and modernization continue, showing that its relationship with Washington extends beyond a single aircraft program. Al Jazeera’s report notes that six completed Turkish F-35s remain stored in the United States. Officials have discussed Indonesia in connection with the S-400s, but Jakarta has denied a possible purchase and the destination remains undisclosed. The next verifiable milestones are U.S. decisions on restrictions and program participation. An exact new jet order, a delivery timetable or an automatic lifting of sanctions cannot yet be treated as settled.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:0 40px;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:16px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody></tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="background:#E9F4EF;border-left:4px solid #006B5E;" width="100%">
+<tbody>
+<tr>
+<td style="padding:22px 24px;">
+<p style="margin:0 0 6px;font:700 12px Arial,Helvetica,sans-serif;color:#006B5E;">DAILY TRIVIA</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><strong>What is the spiritual title of Mongolia’s recently enthroned Buddhist leader?</strong></p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;">A) Panchen Lama<br>
+B) Bogd Khan<br>
+C) Jebtsundamba Khutuktu ✅<br>
+D) Rinpoche</p>
+<p style="margin:0 0 12px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#132D30;"><em>Answer: C) Jebtsundamba Khutuktu, also known as the Bogd Gegeen. The title dates back to the 17th century, and the new spiritual leader is recognized as the 10th reincarnation in the lineage.</em></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:24px 40px 0;">
+<table cellpadding="0" cellspacing="0" style="border:1px dashed #006B5E;border-radius:3px;" width="100%">
+<tbody>
+<tr>
+<td align="center" style="padding:18px;font:14px/1.6 Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 8px;font:600 17px/1.4 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">Know someone who wants a wider view of the news?</p>
+<a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#006B5E;font-weight:700;text-decoration:underline;">Forward this email</a>  ·  <a builder-link-id="-27" href="https://worldskim.com/archive.html" style="color:#006B5E;font-weight:700;text-decoration:underline;" data-link-id="208379008337839975">Past editions</a></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align="center" class="px" style="padding:32px 40px 10px;">
+<p style="margin:0 0 10px;font:600 26px/1.25 'Space Grotesk',Arial,Helvetica,sans-serif;color:#132D30;">You're All Caught Up.</p>
+<p style="margin:0 auto 20px;max-width:440px;font:15px/1.65 Arial,Helvetica,sans-serif;color:#52675D;">Thank you for reading. Your next briefing arrives tomorrow morning with the stories shaping the world, explained in a clear daily briefing.</p>
+<a builder-link-id="-28" data-link-type="webview" href="{$url}" style="display:inline-block;padding:12px 26px;border-radius:3px;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;background:#006B5E;color:#ffffff;" data-link-id="208379008348325752">View this edition online</a></td>
+</tr>
+<tr>
+<td class="px" style="padding:30px 40px 0;"></td>
+</tr>
+<tr>
+<td class="px" style="background:#132D30;border-top:4px solid #006B5E;padding:32px 40px 28px;"><a builder-link-id="-29" href="https://worldskim.com" style="font:700 26px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;color:#ffffff;" data-link-id="208379008361957258">World Skim</a>
+<p style="margin:16px 0 18px;font:14px/1.65 Arial,Helvetica,sans-serif;color:#C9DAD3;">A wider view of the news, every morning. The biggest stories explained, quick updates from every corner of the world, one story in depth and a little trivia. Every fact links back to the original reporting.</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td style="font:14px Arial,Helvetica,sans-serif;color:#ffffff;padding:0 14px 0 0;">Got this from a friend?</td>
+<td><a builder-link-id="-30" href="https://worldskim.com/#signup" style="display:inline-block;background:#7FD3A0;color:#0F2A25;font:700 14px Arial,Helvetica,sans-serif;text-decoration:none;padding:10px 18px;border-radius:999px;" data-link-id="208379008374540188">Subscribe for free</a></td>
+</tr>
+</tbody>
+</table>
+<p style="margin:20px 0 0;font:13px/1.8 Arial,Helvetica,sans-serif;color:#5F7C77;"><a builder-link-id="-31" data-link-type="webview" href="{$url}" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208379008387123109">Read on the web</a>  ·  <a builder-link-id="-32" href="https://worldskim.com/archive.html" style="color:#ffffff;text-decoration:none;font-weight:700;" data-link-id="208379008398657453">Past editions</a>  ·  <a href="mailto:?subject=You%20should%20read%20World%20Skim&amp;body=A%20short%20daily%20read%20on%20the%20stories%20shaping%20the%20world%3A%20https%3A//worldskim.com" style="color:#ffffff;text-decoration:none;font-weight:700;">Forward to a friend</a></p>
+<table cellpadding="0" cellspacing="0" style="margin-top:20px;border-top:1px solid #2E4A4C;" width="100%">
+<tbody>
+<tr>
+<td style="padding-top:18px;">
+<p style="margin:0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;">You're receiving this because you subscribed to World Skim at worldskim.com. Our mailing address is 1032 E Brandon Blvd #9644, Brandon, FL 33511, United States.</p>
+<p style="margin:10px 0 0;font:12px/1.7 Arial,Helvetica,sans-serif;color:#93AAA2;"><a builder-link-id="-33" data-link-type="unsubscribe" href="{$unsubscribe}" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208379008413337531">Unsubscribe</a> · <a builder-link-id="-34" href="https://worldskim.com/privacy.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208379008424871887">Privacy policy</a> · <a builder-link-id="-35" href="https://worldskim.com/terms.html" style="color:#C9DAD3;text-decoration:underline;" data-link-id="208379008434309078">Terms</a> · <a href="mailto:hello@worldskim.com" style="color:#C9DAD3;text-decoration:underline;">Contact</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!--{$body_bottom}-->
+<!--{$body_bottom}-->
+<table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="width: 680px; min-width: 680px;" class="mlMainContent" dir="ltr">
+    <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+                    <tr>
+                        <td style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 125%; color: #000000; padding-top: 15px;" class="ml-rte-footer" align="left">
+                            <p>1032 E Brandon Blvd 9644, Brandon<br>United States of America</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="mlRTEfooterUnsubscribe" style="line-height: 125%;" align="left">
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="20"></td>
+                    </tr>
+                </table>
+                        <table border="0" cellpadding="0" width="100%" class="mlMainContent" style="border-top: 1px solid #d1d3d3; width: 100%; border-collapse: initial;">
+    <tr class="ml-hide-branding">
+        <td>
+            <table border="0" cellpadding="0">
+                <tr>
+                    <td style="padding-top:20px;">
+                        <a href="https://www.mailerlite.com" target="_blank" data-link-id="208379008444794842">
+                            <img width="100" border="0" alt="Sent by MailerLite" src="https://assets.mlcdn.com/ml/logo/sent-by-mailerlite.png" style="display: block;">
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td height="20"></td>
+    </tr>
+</table>
+
+        </td>
+    </tr>
+</table>
+</body>
+</html>
